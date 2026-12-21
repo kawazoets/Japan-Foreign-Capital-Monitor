@@ -5,9 +5,9 @@
 This public research register tracks Japanese corporate acquisitions, real estate, infrastructure, development and divestments by overseas financial sponsors and institutional investors. It is not a forecast or an investment recommendation.
 
 ## Data
-- [Deal register](data/deals.json) — December 21, 2026 snapshot: 60 selected transaction records, including acquisitions, strategic investments, development and divestments; not a count of completed overseas acquisitions.
+- [Deal register](data/deals.json) — December 21, 2026 snapshot: 69 selected transaction records, including acquisitions, strategic investments, development and divestments; not a count of completed overseas acquisitions.
 - [Institutional fund capital commitments](data/funding_commitments.json) — four fund-level capital commitments and investment platforms; separate from underlying asset transactions.
-- [Review batch 2](data/reviews/2026-12-21.json) [review batch 3](data/reviews/2026-12-21-batch-03.json) and [review batch 4](data/reviews/2026-12-21-batch-04.json) — source verification decisions and deferred leads.
+- [Review batch 2](data/reviews/2026-12-21.json) [review batch 3](data/reviews/2026-12-21-batch-03.json) [review batch 4](data/reviews/2026-12-21-batch-04.json) and [review batch 5](data/reviews/2026-12-21-batch-05.json) — source verification decisions and deferred leads.
 - [Investor watchlist](config/investors.json) — 50 candidate investment organizations; not a claim all invest in Japan.
 
 ## Coverage and methodology
@@ -16,7 +16,7 @@ This public research register tracks Japanese corporate acquisitions, real estat
 - The unit is a transaction, not an article. A competing offer, subsequent completion, or asset sale by one foreign investor to another must not be counted twice. Buyer and seller are separate fields. A later distinct resale is a separate transaction.
 - Separate acquisitions, divestments and development projects. Capture status and announcement/completion dates separately. Do not treat planned deals as completed.
 - Amounts distinguish equity, enterprise, partial stake, whole asset, target end value and other bases. Missing amounts are null, not zero; do not combine incommensurable values or claim total foreign capital inflows from deal values. Preserve original currency.
-- `buyer_region` is sponsor domicile or reported base, not source of ultimate investor money. No inferred beneficial ownership. Operating-company investments are contextual and excluded from fund-only totals.
+- `buyer_region` is sponsor domicile or reported base, not source of ultimate investor money. No inferred beneficial ownership. Manager location alone does not establish the origin of invested capital; domestic-funded acquisitions and portfolio-company add-ons are distinguished. Operating-company investments are contextual and excluded from fund-only totals.
 - Public, factual summaries and source URLs only; no credentials, personal information or copied paywalled articles.
 
 ## Update process
