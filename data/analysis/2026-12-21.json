@@ -1,0 +1,1460 @@
+{
+  "analysis_date": "2026-12-21",
+  "source": {
+    "path": "data/deals.json",
+    "blob_sha": "68b7ade5ab227d58734f6cda51c81f73e28c770e",
+    "register_record_count": 69
+  },
+  "methodology": {
+    "scope": "Selected, non-exhaustive sample. Main cohort is fund/institutional acquisitions, strategic equity, development and project investment involving an overseas manager or institutional sponsor; includes announced, reported, partial and completed cases. Excludes divestments, adjacent operators and domestic-funded / solely indirect anchor-LP context cases. Not a measurement of actual FDI, paid-in capital or completed acquisitions.",
+    "region": "Regions based on manager/sponsor labels in buyer_region, not beneficial owner/LP country, ignoring Japanese partners in classification. Cross-region includes competing bids and multi-region JV. North America comprises US, Canada, and North America label; Europe includes Sweden, UK, France and Netherlands; Asia includes Singapore, Hong Kong, Korea, Asia/Asia-Pacific; Qatar is Middle East.",
+    "manager": "Manually normalized investor families and named investment managers. Multiple entities per deal permitted (including bidders and platform sponsors), no seller-only participation. GIC hotel buyer is reported; PGGM reported-only Aberdeen backer and unnamed sovereign in SAMTY628 not attributed. Hillhouse group includes related Rava/portfolio platforms, not direct purchase of every asset. ESR12 ESR is retained platform/participant as well as seller, not necessarily the acquiring investor. QIA links via OQCI; BlackRock/Temasek via joint vehicle. Counts are not rankings by capital or completed acquisition totals.",
+    "value": "Original currency; amounts and EV, asset valuations, purchase consideration, partial stakes, planned subscriptions and target future project values are distinct; do not sum or compare as like-for-like paid amounts. Null not zero. Ranking is simply numeric ordering of JPY figures as recorded, not actual foreign capital inflow."
+  },
+  "cohort": {
+    "main_count": 53,
+    "main_ids": [
+      "NSG",
+      "KAKAKU",
+      "TAIYO",
+      "FUJITEC",
+      "MCJ",
+      "FINETODAY",
+      "JSB",
+      "HOGY",
+      "MANDOM",
+      "MAMEZO",
+      "ESOL",
+      "NDC",
+      "JWB",
+      "SUGIKO",
+      "NIDEC",
+      "OMRON",
+      "DENTSU",
+      "OSAKADC",
+      "KKRHOTEL",
+      "LONESTAR",
+      "ESR12",
+      "ESR3",
+      "CLAS",
+      "ABERDEEN",
+      "PGIM",
+      "NARASHINO",
+      "CLDC",
+      "ICHIBANYA",
+      "SAPPORORE",
+      "BAUDROIE",
+      "INFORICH",
+      "SCHOTEL",
+      "JUNIPER",
+      "CIFLAVORS",
+      "ALTEMIRA",
+      "SHARINGTECH",
+      "KMCT",
+      "BDL",
+      "FINSTANDARD",
+      "HUGE",
+      "NECDC",
+      "AVATAR24",
+      "TRIALGIC",
+      "SUGIHDGIC",
+      "SAZABY",
+      "NII_OQCI",
+      "RECRUITEDU",
+      "ASUENE",
+      "SAMTY628",
+      "CIRCLACE",
+      "DASH8",
+      "WEAVEBGO10",
+      "TRIVIUM3"
+    ],
+    "divestment_count": 9,
+    "divestment_ids": [
+      "AYUMI",
+      "KANAMEL",
+      "IWASAKI",
+      "CTT",
+      "JPSYSTEMS",
+      "ETVOS",
+      "PCPMARUNOUCHI",
+      "WEAVERECAP14",
+      "TAUNS_TRUSTAR"
+    ],
+    "adjacent_operator_ids": [
+      "ENERGYVAULT",
+      "KIX15",
+      "MANAGEMENTBASE",
+      "TOLAB"
+    ],
+    "context_only_ids": [
+      "WEAVEJAPAN108",
+      "GAIANIXX",
+      "HEARTBEATS"
+    ]
+  },
+  "sector": [
+    {
+      "label": "real_estate",
+      "count": 15
+    },
+    {
+      "label": "consumer",
+      "count": 9
+    },
+    {
+      "label": "manufacturing",
+      "count": 8
+    },
+    {
+      "label": "technology",
+      "count": 8
+    },
+    {
+      "label": "infrastructure",
+      "count": 4
+    },
+    {
+      "label": "healthcare",
+      "count": 3
+    },
+    {
+      "label": "hospitality",
+      "count": 2
+    },
+    {
+      "label": "industrial_services",
+      "count": 2
+    },
+    {
+      "label": "education",
+      "count": 1
+    },
+    {
+      "label": "financial_services",
+      "count": 1
+    }
+  ],
+  "real_estate_breakdown": [
+    {
+      "label": "Residential incl. student housing and serviced apartments",
+      "count": 9
+    },
+    {
+      "label": "Logistics",
+      "count": 4
+    },
+    {
+      "label": "Mixed-use property company",
+      "count": 1
+    },
+    {
+      "label": "Office",
+      "count": 1
+    }
+  ],
+  "property_hospitality_infrastructure_count": 21,
+  "transaction_type": [
+    {
+      "label": "acquisition",
+      "count": 44
+    },
+    {
+      "label": "strategic_equity_investment",
+      "count": 6
+    },
+    {
+      "label": "development",
+      "count": 2
+    },
+    {
+      "label": "project_investment",
+      "count": 1
+    }
+  ],
+  "status": [
+    {
+      "label": "completed",
+      "count": 21
+    },
+    {
+      "label": "agreed",
+      "count": 9
+    },
+    {
+      "label": "invested",
+      "count": 5
+    },
+    {
+      "label": "announced",
+      "count": 4
+    },
+    {
+      "label": "reported_completed",
+      "count": 4
+    },
+    {
+      "label": "tender_completed",
+      "count": 3
+    },
+    {
+      "label": "tender_results_announced",
+      "count": 2
+    },
+    {
+      "label": "construction_started",
+      "count": 1
+    },
+    {
+      "label": "financial_close",
+      "count": 1
+    },
+    {
+      "label": "partially_completed",
+      "count": 1
+    },
+    {
+      "label": "pending",
+      "count": 1
+    },
+    {
+      "label": "reported_acquisition",
+      "count": 1
+    }
+  ],
+  "exclusive_regions": [
+    {
+      "label": "North America",
+      "count": 22
+    },
+    {
+      "label": "Asia",
+      "count": 18
+    },
+    {
+      "label": "Cross-region",
+      "count": 8
+    },
+    {
+      "label": "Europe",
+      "count": 3
+    },
+    {
+      "label": "Middle East",
+      "count": 2
+    }
+  ],
+  "region_involvement": [
+    {
+      "label": "North America",
+      "count": 27
+    },
+    {
+      "label": "Asia",
+      "count": 25
+    },
+    {
+      "label": "Europe",
+      "count": 7
+    },
+    {
+      "label": "Middle East",
+      "count": 2
+    }
+  ],
+  "deal_region_labels": [
+    {
+      "id": "NSG",
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "id": "KAKAKU",
+      "regions": [
+        "North America",
+        "Europe"
+      ]
+    },
+    {
+      "id": "TAIYO",
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "id": "FUJITEC",
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "id": "MCJ",
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "id": "FINETODAY",
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "id": "JSB",
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "id": "HOGY",
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "id": "MANDOM",
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "id": "MAMEZO",
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "id": "ESOL",
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "id": "NDC",
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "id": "JWB",
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "id": "SUGIKO",
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "id": "NIDEC",
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "id": "OMRON",
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "id": "DENTSU",
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "id": "OSAKADC",
+      "regions": [
+        "Asia"
+      ]
+    },
+    {
+      "id": "KKRHOTEL",
+      "regions": [
+        "Asia"
+      ]
+    },
+    {
+      "id": "LONESTAR",
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "id": "ESR12",
+      "regions": [
+        "North America",
+        "Asia"
+      ]
+    },
+    {
+      "id": "ESR3",
+      "regions": [
+        "Europe",
+        "Asia"
+      ]
+    },
+    {
+      "id": "CLAS",
+      "regions": [
+        "Asia"
+      ]
+    },
+    {
+      "id": "ABERDEEN",
+      "regions": [
+        "Europe",
+        "Asia"
+      ]
+    },
+    {
+      "id": "PGIM",
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "id": "NARASHINO",
+      "regions": [
+        "Europe",
+        "Asia"
+      ]
+    },
+    {
+      "id": "CLDC",
+      "regions": [
+        "Asia"
+      ]
+    },
+    {
+      "id": "ICHIBANYA",
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "id": "SAPPORORE",
+      "regions": [
+        "North America",
+        "Asia"
+      ]
+    },
+    {
+      "id": "BAUDROIE",
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "id": "INFORICH",
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "id": "SCHOTEL",
+      "regions": [
+        "Asia"
+      ]
+    },
+    {
+      "id": "JUNIPER",
+      "regions": [
+        "Asia"
+      ]
+    },
+    {
+      "id": "CIFLAVORS",
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "id": "ALTEMIRA",
+      "regions": [
+        "Asia"
+      ]
+    },
+    {
+      "id": "SHARINGTECH",
+      "regions": [
+        "Asia"
+      ]
+    },
+    {
+      "id": "KMCT",
+      "regions": [
+        "Asia"
+      ]
+    },
+    {
+      "id": "BDL",
+      "regions": [
+        "Asia"
+      ]
+    },
+    {
+      "id": "FINSTANDARD",
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "id": "HUGE",
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "id": "NECDC",
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "id": "AVATAR24",
+      "regions": [
+        "Asia"
+      ]
+    },
+    {
+      "id": "TRIALGIC",
+      "regions": [
+        "Asia"
+      ]
+    },
+    {
+      "id": "SUGIHDGIC",
+      "regions": [
+        "Asia"
+      ]
+    },
+    {
+      "id": "SAZABY",
+      "regions": [
+        "Asia"
+      ]
+    },
+    {
+      "id": "NII_OQCI",
+      "regions": [
+        "Middle East"
+      ]
+    },
+    {
+      "id": "RECRUITEDU",
+      "regions": [
+        "Middle East"
+      ]
+    },
+    {
+      "id": "ASUENE",
+      "regions": [
+        "North America",
+        "Asia"
+      ]
+    },
+    {
+      "id": "SAMTY628",
+      "regions": [
+        "Asia"
+      ]
+    },
+    {
+      "id": "CIRCLACE",
+      "regions": [
+        "Asia"
+      ]
+    },
+    {
+      "id": "DASH8",
+      "regions": [
+        "Asia"
+      ]
+    },
+    {
+      "id": "WEAVEBGO10",
+      "regions": [
+        "North America",
+        "Asia"
+      ]
+    },
+    {
+      "id": "TRIVIUM3",
+      "regions": [
+        "Asia"
+      ]
+    }
+  ],
+  "manager_involvement": [
+    {
+      "manager": "Bain Capital",
+      "count": 6,
+      "ids": [
+        "KAKAKU",
+        "MCJ",
+        "FINETODAY",
+        "ESOL",
+        "BAUDROIE",
+        "INFORICH"
+      ]
+    },
+    {
+      "manager": "Carlyle",
+      "count": 5,
+      "ids": [
+        "HOGY",
+        "NDC",
+        "SUGIKO",
+        "NIDEC",
+        "OMRON"
+      ]
+    },
+    {
+      "manager": "GIC",
+      "count": 4,
+      "ids": [
+        "KKRHOTEL",
+        "TRIALGIC",
+        "SUGIHDGIC",
+        "SAZABY"
+      ]
+    },
+    {
+      "manager": "KKR",
+      "count": 4,
+      "ids": [
+        "TAIYO",
+        "ICHIBANYA",
+        "SAPPORORE",
+        "CIFLAVORS"
+      ]
+    },
+    {
+      "manager": "CapitaLand",
+      "count": 3,
+      "ids": [
+        "OSAKADC",
+        "CLAS",
+        "CLDC"
+      ]
+    },
+    {
+      "manager": "EQT",
+      "count": 3,
+      "ids": [
+        "KAKAKU",
+        "FUJITEC",
+        "MAMEZO"
+      ]
+    },
+    {
+      "manager": "ESR",
+      "count": 3,
+      "ids": [
+        "ESR12",
+        "ESR3",
+        "NARASHINO"
+      ]
+    },
+    {
+      "manager": "Hillhouse (incl. Rava)",
+      "count": 3,
+      "ids": [
+        "SAMTY628",
+        "CIRCLACE",
+        "DASH8"
+      ]
+    },
+    {
+      "manager": "L Catterton",
+      "count": 2,
+      "ids": [
+        "FINSTANDARD",
+        "HUGE"
+      ]
+    },
+    {
+      "manager": "MBK Partners",
+      "count": 2,
+      "ids": [
+        "ALTEMIRA",
+        "SHARINGTECH"
+      ]
+    },
+    {
+      "manager": "PGGM",
+      "count": 2,
+      "ids": [
+        "ESR3",
+        "NARASHINO"
+      ]
+    },
+    {
+      "manager": "QIA via OQCI Fund",
+      "count": 2,
+      "ids": [
+        "NII_OQCI",
+        "RECRUITEDU"
+      ]
+    },
+    {
+      "manager": "Weave Living",
+      "count": 2,
+      "ids": [
+        "ABERDEEN",
+        "WEAVEBGO10"
+      ]
+    },
+    {
+      "manager": "Aberdeen",
+      "count": 1,
+      "ids": [
+        "ABERDEEN"
+      ]
+    },
+    {
+      "manager": "Advent",
+      "count": 1,
+      "ids": [
+        "JWB"
+      ]
+    },
+    {
+      "manager": "Apollo",
+      "count": 1,
+      "ids": [
+        "NSG"
+      ]
+    },
+    {
+      "manager": "Avatar Capital Partners",
+      "count": 1,
+      "ids": [
+        "AVATAR24"
+      ]
+    },
+    {
+      "manager": "BGO",
+      "count": 1,
+      "ids": [
+        "WEAVEBGO10"
+      ]
+    },
+    {
+      "manager": "BlackRock",
+      "count": 1,
+      "ids": [
+        "ASUENE"
+      ]
+    },
+    {
+      "manager": "BNP Paribas AM Alts",
+      "count": 1,
+      "ids": [
+        "ESR3"
+      ]
+    },
+    {
+      "manager": "Brookfield",
+      "count": 1,
+      "ids": [
+        "DENTSU"
+      ]
+    },
+    {
+      "manager": "CVC",
+      "count": 1,
+      "ids": [
+        "MANDOM"
+      ]
+    },
+    {
+      "manager": "DigitalBridge",
+      "count": 1,
+      "ids": [
+        "NECDC"
+      ]
+    },
+    {
+      "manager": "Juniper Assets",
+      "count": 1,
+      "ids": [
+        "JUNIPER"
+      ]
+    },
+    {
+      "manager": "Lone Star",
+      "count": 1,
+      "ids": [
+        "LONESTAR"
+      ]
+    },
+    {
+      "manager": "Longreach Group",
+      "count": 1,
+      "ids": [
+        "BDL"
+      ]
+    },
+    {
+      "manager": "Orchestra Private Equity",
+      "count": 1,
+      "ids": [
+        "KMCT"
+      ]
+    },
+    {
+      "manager": "PAG",
+      "count": 1,
+      "ids": [
+        "SAPPORORE"
+      ]
+    },
+    {
+      "manager": "PGIM",
+      "count": 1,
+      "ids": [
+        "PGIM"
+      ]
+    },
+    {
+      "manager": "SC Capital Partners",
+      "count": 1,
+      "ids": [
+        "SCHOTEL"
+      ]
+    },
+    {
+      "manager": "Temasek",
+      "count": 1,
+      "ids": [
+        "ASUENE"
+      ]
+    },
+    {
+      "manager": "TPG",
+      "count": 1,
+      "ids": [
+        "ESR12"
+      ]
+    },
+    {
+      "manager": "Trivium Asset Management",
+      "count": 1,
+      "ids": [
+        "TRIVIUM3"
+      ]
+    },
+    {
+      "manager": "Warburg Pincus",
+      "count": 1,
+      "ids": [
+        "JSB"
+      ]
+    }
+  ],
+  "deal_manager_labels": {
+    "NSG": [
+      "Apollo"
+    ],
+    "KAKAKU": [
+      "EQT",
+      "Bain Capital"
+    ],
+    "TAIYO": [
+      "KKR"
+    ],
+    "FUJITEC": [
+      "EQT"
+    ],
+    "MCJ": [
+      "Bain Capital"
+    ],
+    "FINETODAY": [
+      "Bain Capital"
+    ],
+    "JSB": [
+      "Warburg Pincus"
+    ],
+    "HOGY": [
+      "Carlyle"
+    ],
+    "MANDOM": [
+      "CVC"
+    ],
+    "MAMEZO": [
+      "EQT"
+    ],
+    "ESOL": [
+      "Bain Capital"
+    ],
+    "NDC": [
+      "Carlyle"
+    ],
+    "JWB": [
+      "Advent"
+    ],
+    "SUGIKO": [
+      "Carlyle"
+    ],
+    "NIDEC": [
+      "Carlyle"
+    ],
+    "OMRON": [
+      "Carlyle"
+    ],
+    "DENTSU": [
+      "Brookfield"
+    ],
+    "OSAKADC": [
+      "CapitaLand"
+    ],
+    "KKRHOTEL": [
+      "GIC"
+    ],
+    "LONESTAR": [
+      "Lone Star"
+    ],
+    "ESR12": [
+      "TPG",
+      "ESR"
+    ],
+    "ESR3": [
+      "BNP Paribas AM Alts",
+      "PGGM",
+      "ESR"
+    ],
+    "CLAS": [
+      "CapitaLand"
+    ],
+    "ABERDEEN": [
+      "Aberdeen",
+      "Weave Living"
+    ],
+    "PGIM": [
+      "PGIM"
+    ],
+    "NARASHINO": [
+      "ESR",
+      "PGGM"
+    ],
+    "CLDC": [
+      "CapitaLand"
+    ],
+    "ICHIBANYA": [
+      "KKR"
+    ],
+    "SAPPORORE": [
+      "PAG",
+      "KKR"
+    ],
+    "BAUDROIE": [
+      "Bain Capital"
+    ],
+    "INFORICH": [
+      "Bain Capital"
+    ],
+    "SCHOTEL": [
+      "SC Capital Partners"
+    ],
+    "JUNIPER": [
+      "Juniper Assets"
+    ],
+    "CIFLAVORS": [
+      "KKR"
+    ],
+    "ALTEMIRA": [
+      "MBK Partners"
+    ],
+    "SHARINGTECH": [
+      "MBK Partners"
+    ],
+    "KMCT": [
+      "Orchestra Private Equity"
+    ],
+    "BDL": [
+      "Longreach Group"
+    ],
+    "FINSTANDARD": [
+      "L Catterton"
+    ],
+    "HUGE": [
+      "L Catterton"
+    ],
+    "NECDC": [
+      "DigitalBridge"
+    ],
+    "AVATAR24": [
+      "Avatar Capital Partners"
+    ],
+    "TRIALGIC": [
+      "GIC"
+    ],
+    "SUGIHDGIC": [
+      "GIC"
+    ],
+    "SAZABY": [
+      "GIC"
+    ],
+    "NII_OQCI": [
+      "QIA via OQCI Fund"
+    ],
+    "RECRUITEDU": [
+      "QIA via OQCI Fund"
+    ],
+    "ASUENE": [
+      "BlackRock",
+      "Temasek"
+    ],
+    "SAMTY628": [
+      "Hillhouse (incl. Rava)"
+    ],
+    "CIRCLACE": [
+      "Hillhouse (incl. Rava)"
+    ],
+    "DASH8": [
+      "Hillhouse (incl. Rava)"
+    ],
+    "WEAVEBGO10": [
+      "Weave Living",
+      "BGO"
+    ],
+    "TRIVIUM3": [
+      "Trivium Asset Management"
+    ]
+  },
+  "amount_coverage": [
+    {
+      "label": "unknown",
+      "count": 29
+    },
+    {
+      "label": "JPY",
+      "count": 20
+    },
+    {
+      "label": "USD",
+      "count": 4
+    }
+  ],
+  "amount_basis_counts": [
+    {
+      "label": "reported_deal_value",
+      "count": 8
+    },
+    {
+      "label": "enterprise_value",
+      "count": 2
+    },
+    {
+      "label": "49_percent_stake_purchase_consideration",
+      "count": 1
+    },
+    {
+      "label": "approximate_gross_asset_value",
+      "count": 1
+    },
+    {
+      "label": "approximate_portfolio_acquisition_value",
+      "count": 1
+    },
+    {
+      "label": "approximate_portfolio_value",
+      "count": 1
+    },
+    {
+      "label": "completed_new_share_subscription",
+      "count": 1
+    },
+    {
+      "label": "officially_disclosed_total_purchase_price",
+      "count": 1
+    },
+    {
+      "label": "planned_preferred_share_subscription",
+      "count": 1
+    },
+    {
+      "label": "reported_equity_valuation",
+      "count": 1
+    },
+    {
+      "label": "reported_partial_stake_value",
+      "count": 1
+    },
+    {
+      "label": "reported_portfolio_value",
+      "count": 1
+    },
+    {
+      "label": "reported_tender_purchase_consideration",
+      "count": 1
+    },
+    {
+      "label": "target_end_value_lower_bound",
+      "count": 1
+    },
+    {
+      "label": "tender_offer_announced_value",
+      "count": 1
+    },
+    {
+      "label": "transaction_value",
+      "count": 1
+    }
+  ],
+  "amount_records": [
+    {
+      "id": "NSG",
+      "name_ja": "日本板硝子",
+      "buyer": "Apollo",
+      "amount": 590000000000,
+      "currency": "JPY",
+      "amount_basis": "enterprise_value",
+      "status": "completed"
+    },
+    {
+      "id": "TAIYO",
+      "name_ja": "太陽ホールディングス",
+      "buyer": "KKR; Sekisui Chemical; Kowa",
+      "amount": 528600000000,
+      "currency": "JPY",
+      "amount_basis": "officially_disclosed_total_purchase_price",
+      "status": "tender_completed"
+    },
+    {
+      "id": "SAPPORORE",
+      "name_ja": "サッポロ不動産開発",
+      "buyer": "PAG; KKR",
+      "amount": 477000000000,
+      "currency": "JPY",
+      "amount_basis": "enterprise_value",
+      "status": "partially_completed"
+    },
+    {
+      "id": "FUJITEC",
+      "name_ja": "フジテック",
+      "buyer": "EQT",
+      "amount": 408100000000,
+      "currency": "JPY",
+      "amount_basis": "reported_deal_value",
+      "status": "reported_completed"
+    },
+    {
+      "id": "DENTSU",
+      "name_ja": "電通本社ビル",
+      "buyer": "Brookfield",
+      "amount": 300000000000,
+      "currency": "JPY",
+      "amount_basis": "reported_deal_value",
+      "status": "reported_acquisition"
+    },
+    {
+      "id": "MCJ",
+      "name_ja": "MCJ",
+      "buyer": "Bain Capital; management",
+      "amount": 208200000000,
+      "currency": "JPY",
+      "amount_basis": "reported_deal_value",
+      "status": "reported_completed"
+    },
+    {
+      "id": "FINETODAY",
+      "name_ja": "ファイントゥデイ",
+      "buyer": "Bain Capital",
+      "amount": 200000000000,
+      "currency": "JPY",
+      "amount_basis": "reported_deal_value",
+      "status": "completed"
+    },
+    {
+      "id": "JSB",
+      "name_ja": "ジェイ・エス・ビー",
+      "buyer": "Warburg Pincus",
+      "amount": 191400000000,
+      "currency": "JPY",
+      "amount_basis": "reported_deal_value",
+      "status": "completed"
+    },
+    {
+      "id": "HOGY",
+      "name_ja": "ホギメディカル",
+      "buyer": "Carlyle",
+      "amount": 144600000000,
+      "currency": "JPY",
+      "amount_basis": "reported_deal_value",
+      "status": "reported_completed"
+    },
+    {
+      "id": "ALTEMIRA",
+      "name_ja": "アルテミラ・ホールディングス",
+      "buyer": "MBK Partners",
+      "amount": 130000000000,
+      "currency": "JPY",
+      "amount_basis": "reported_deal_value",
+      "status": "completed"
+    },
+    {
+      "id": "MANDOM",
+      "name_ja": "マンダム",
+      "buyer": "CVC; management",
+      "amount": 126000000000,
+      "currency": "JPY",
+      "amount_basis": "reported_deal_value",
+      "status": "reported_completed"
+    },
+    {
+      "id": "OSAKADC",
+      "name_ja": "大阪40.5MWデータセンター",
+      "buyer": "CapitaLand Ascendas REIT",
+      "amount": 76400000000,
+      "currency": "JPY",
+      "amount_basis": "49_percent_stake_purchase_consideration",
+      "status": "completed"
+    },
+    {
+      "id": "NARASHINO",
+      "name_ja": "習志野物流施設",
+      "buyer": "ESR; PGGM",
+      "amount": 70000000000,
+      "currency": "JPY",
+      "amount_basis": "target_end_value_lower_bound",
+      "status": "announced"
+    },
+    {
+      "id": "TRIALGIC",
+      "name_ja": "トライアルホールディングス",
+      "buyer": "GIC (Crimson White Investment)",
+      "amount": 36800000000,
+      "currency": "JPY",
+      "amount_basis": "planned_preferred_share_subscription",
+      "status": "agreed"
+    },
+    {
+      "id": "WEAVEBGO10",
+      "name_ja": "東京都内の賃貸住宅10物件",
+      "buyer": "Weave Living; BGO Strategic Capital Partners",
+      "amount": 22000000000,
+      "currency": "JPY",
+      "amount_basis": "approximate_portfolio_value",
+      "status": "announced"
+    },
+    {
+      "id": "SUGIHDGIC",
+      "name_ja": "スギホールディングス（スギ薬局）",
+      "buyer": "GIC",
+      "amount": 16236990000,
+      "currency": "JPY",
+      "amount_basis": "completed_new_share_subscription",
+      "status": "completed"
+    },
+    {
+      "id": "ABERDEEN",
+      "name_ja": "都心賃貸住宅6物件",
+      "buyer": "Aberdeen; Weave Living",
+      "amount": 15000000000,
+      "currency": "JPY",
+      "amount_basis": "reported_portfolio_value",
+      "status": "completed"
+    },
+    {
+      "id": "ESOL",
+      "name_ja": "イーソル",
+      "buyer": "Bain Capital; management",
+      "amount": 10500000000,
+      "currency": "JPY",
+      "amount_basis": "reported_partial_stake_value",
+      "status": "tender_results_announced"
+    },
+    {
+      "id": "CIRCLACE",
+      "name_ja": "サークレイス",
+      "buyer": "Hillhouse Fund V, L.P. (HHH1 LLC)",
+      "amount": 8666000000,
+      "currency": "JPY",
+      "amount_basis": "reported_tender_purchase_consideration",
+      "status": "completed"
+    },
+    {
+      "id": "CLAS",
+      "name_ja": "神奈川賃貸住宅3物件",
+      "buyer": "CapitaLand Ascott Trust",
+      "amount": 4600000000,
+      "currency": "JPY",
+      "amount_basis": "transaction_value",
+      "status": "completed"
+    },
+    {
+      "id": "KAKAKU",
+      "name_ja": "カカクコム",
+      "buyer": "EQT; Digital Garage; competing Bain Capital/LY",
+      "amount": 4600000000,
+      "currency": "USD",
+      "amount_basis": "reported_equity_valuation",
+      "status": "pending"
+    },
+    {
+      "id": "DASH8",
+      "name_ja": "東京都内の賃貸住宅8物件（約550室）",
+      "buyer": "Dash Living (Rava Partners / Hillhouse-backed)",
+      "amount": 400000000,
+      "currency": "USD",
+      "amount_basis": "approximate_gross_asset_value",
+      "status": "completed"
+    },
+    {
+      "id": "MAMEZO",
+      "name_ja": "豆蔵",
+      "buyer": "EQT",
+      "amount": 371000000,
+      "currency": "USD",
+      "amount_basis": "tender_offer_announced_value",
+      "status": "tender_completed"
+    },
+    {
+      "id": "SAMTY628",
+      "name_ja": "東京・大阪・名古屋の新築賃貸住宅12物件（628戸）",
+      "buyer": "Samty multifamily asset fund (Hillhouse-backed; unnamed sovereign wealth partner)",
+      "amount": 140000000,
+      "currency": "USD",
+      "amount_basis": "approximate_portfolio_acquisition_value",
+      "status": "completed"
+    }
+  ],
+  "exits": {
+    "count": 9,
+    "buyers_group": [
+      {
+        "label": "Japan",
+        "count": 7
+      },
+      {
+        "label": "Southeast Asia (reported; country not established)",
+        "count": 1
+      },
+      {
+        "label": "Unknown",
+        "count": 1
+      }
+    ],
+    "status": [
+      {
+        "label": "agreed",
+        "count": 5
+      },
+      {
+        "label": "completed",
+        "count": 2
+      },
+      {
+        "label": "reported_completed",
+        "count": 2
+      }
+    ],
+    "records": [
+      {
+        "id": "AYUMI",
+        "name_ja": "あゆみ製薬",
+        "buyer": "GNI Group",
+        "seller": "Blackstone-led shareholders",
+        "buyer_region": "Japan",
+        "amount": 44800000000,
+        "currency": "JPY",
+        "amount_basis": "reported_deal_value",
+        "status": "agreed"
+      },
+      {
+        "id": "KANAMEL",
+        "name_ja": "KANAMEL",
+        "buyer": "Nippon Television",
+        "seller": "Carlyle",
+        "buyer_region": "Japan",
+        "amount": null,
+        "currency": null,
+        "amount_basis": null,
+        "status": "agreed"
+      },
+      {
+        "id": "IWASAKI",
+        "name_ja": "岩崎電気",
+        "buyer": "Stanley Electric",
+        "seller": "Carlyle",
+        "buyer_region": "Japan",
+        "amount": null,
+        "currency": null,
+        "amount_basis": null,
+        "status": "agreed"
+      },
+      {
+        "id": "CTT",
+        "name_ja": "セントラル・タンクターミナル",
+        "buyer": "Undisclosed institutional investor(s)",
+        "seller": "KKR",
+        "buyer_region": null,
+        "amount": null,
+        "currency": null,
+        "amount_basis": null,
+        "status": "agreed"
+      },
+      {
+        "id": "JPSYSTEMS",
+        "name_ja": "ジャパンシステム・Blueship",
+        "buyer": "Nippon Comsys",
+        "seller": "Longreach Group",
+        "buyer_region": "Japan",
+        "amount": null,
+        "currency": null,
+        "amount_basis": null,
+        "status": "agreed"
+      },
+      {
+        "id": "ETVOS",
+        "name_ja": "エトヴォス",
+        "buyer": "Marubeni Consumer Platform",
+        "seller": "L Catterton",
+        "buyer_region": "Japan",
+        "amount": null,
+        "currency": null,
+        "amount_basis": null,
+        "status": "completed"
+      },
+      {
+        "id": "PCPMARUNOUCHI",
+        "name_ja": "パシフィックセンチュリープレイス丸の内（オフィス8–31階）",
+        "buyer": "Hulic-led domestic consortium including Kenedix (reported)",
+        "seller": "GIC",
+        "buyer_region": "Japan",
+        "amount": 230000000000,
+        "currency": "JPY",
+        "amount_basis": "reported_deal_value",
+        "status": "reported_completed"
+      },
+      {
+        "id": "WEAVERECAP14",
+        "name_ja": "東京都内の賃貸住宅14物件（Weave・KKR共同事業）",
+        "buyer": "Undisclosed Southeast Asian institutional investor (reported)",
+        "seller": "Weave Living; KKR",
+        "buyer_region": "Southeast Asia (reported; country not established)",
+        "amount": 55000000000,
+        "currency": "JPY",
+        "amount_basis": "reported_gross_realisation_value",
+        "status": "reported_completed"
+      },
+      {
+        "id": "TAUNS_TRUSTAR",
+        "name_ja": "タウンズ（体外診断用医薬品）",
+        "buyer": "Kurabo Industries",
+        "seller": "Trustar Capital Japan Partners III; TCJP III Co-Investment; Masaki Nonaka (CEO)",
+        "buyer_region": "Japan",
+        "amount": 13340000000,
+        "currency": "JPY",
+        "amount_basis": "official_acquisition_cost_all_sellers",
+        "status": "completed"
+      }
+    ]
+  }
+}
