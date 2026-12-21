@@ -5,7 +5,8 @@
 This public research register tracks Japanese corporate acquisitions, real estate, infrastructure, development and divestments by overseas financial sponsors and institutional investors. It is not a forecast or an investment recommendation.
 
 ## Data
-- [Deal register](data/deals.json) — initial December 21, 2026 snapshot, 32 candidate transactions (29 previously discussed plus 3 divestments).
+- [Deal register](data/deals.json) — December 21, 2026 snapshot: 50 selected transaction records, including acquisitions, strategic investments, development and divestments; not a count of completed overseas acquisitions.
+- [Review batch 2](data/reviews/2026-12-21.json) and [review batch 3](data/reviews/2026-12-21-batch-03.json) — source verification decisions and deferred leads.
 - [Investor watchlist](config/investors.json) — 50 candidate investment organizations; not a claim all invest in Japan.
 
 ## Coverage and methodology
