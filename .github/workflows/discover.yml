@@ -1,0 +1,34 @@
+name: Discover Japan investment candidates
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 23 * * *'
+  push:
+    paths:
+      - '.github/workflows/discover.yml'
+      - 'scripts/discover.py'
+permissions:
+  contents: write
+concurrency:
+  group: japan-capital-discovery
+  cancel-in-progress: false
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect RSS leads
+        run: python3 scripts/discover.py
+      - name: Commit discovery results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/candidates.json data/runs/
+          if ! git diff --cached --quiet; then
+            git commit -m "Collect Japan investment candidates"
+            git push
+          fi
+      - name: Report complete discovery failure
+        run: |
+          python3 -c 'import datetime as d,json,pathlib,sys; date=d.datetime.now(d.timezone(d.timedelta(hours=9))).date(); p=pathlib.Path("data/runs")/(str(date)+".json"); sys.exit(1 if json.loads(p.read_text())["status"]=="failed" else 0)'
