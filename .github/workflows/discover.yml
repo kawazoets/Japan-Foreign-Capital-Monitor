@@ -27,6 +27,7 @@ jobs:
           git add data/candidates.json data/runs/
           if ! git diff --cached --quiet; then
             git commit -m "Collect Japan investment candidates"
+            git pull --rebase origin main
             git push
           fi
       - name: Report complete discovery failure
