@@ -14,6 +14,7 @@ This public research register tracks Japanese corporate acquisitions, real estat
 - [Year-end analysis snapshot](data/analysis/2026-12-21.json) and [Japanese summary](reports/2026-12-21-summary-ja.md) — sector, sponsor, region, reported transaction scale and exit analysis of the selected register; 53 core cases plus separately classified context and divestments, based on the earlier 69-record immutable analysis snapshot, before the seven exit additions.
 
 - [Japanese chapter 1 draft — sponsor-by-sponsor purchases and exits](reports/2026-12-21-chapter1-ja.md) — comparison of 13 groups with eight additional investment cases/groups, using the 76-record / 22-exit snapshot.
+- [Japanese chapter 2 draft — detailed divestments by sector](reports/2026-12-21-chapter2-ja.md) — 22 exit cases, with acquisition histories, exit structures, source links, and status qualifications.
 - [GIC logistics / GLP historical supplement](reports/2026-12-21-gic-logistics-ja.md) — separate historical research; not included in the 2026 transaction counts.
 
 ## Coverage and methodology
