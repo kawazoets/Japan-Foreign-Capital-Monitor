@@ -3,7 +3,7 @@
   "country": "Japan",
   "snapshot_date": "2026-12-21",
   "parent_dataset": "data/deals.json",
-  "parent_blob_sha": "fef33efc680a4e95a4ff3587965ce5ba41779c5c",
+  "parent_blob_sha": "89c51bc2a022fea4aa55860cabd7d6e3c795ea80",
   "coverage": "22 selected 2026 exit transactions: secondary sponsor sales, acquisitions by operating companies, recapitalisations, securitisations, IPO-follow-on sales. Includes agreed and announced cases, reported and confirmed completed cases. Not exhaustive; no net capital-flow inference. Exclude pure domestic sellers and non-fund foreign operating groups. Same asset may have separate non-overlapping component transactions. Original entry values and exit value basis vary; no aggregate exit figure or IRR. Unknown values null; reported facts labeled.",
   "record_count": 22,
   "route_counts": {
@@ -296,7 +296,7 @@
       "entry_date": "2021-07-01",
       "entry_amount": 160000000000,
       "entry_amount_basis": "JPY original whole business transfer value; not fund equity",
-      "entry_history": "資生堂のパーソナルケア事業譲渡、CVC65%・資生堂35%のJVで開始。",
+      "entry_history": "2021 資生堂のパーソナルケア事業を1600億円規模で譲受（事業全体、CVC自身の出資額ではない）。2022年製造事業譲渡契約、2023年久喜・ベトナム工場取得。2024年12月2日プライム上場承認取消し、2025年10月20日スタンダード上場承認取消し。",
       "exit_announced_date": "2026-02-02",
       "exit_completed_date": "2026-06-01",
       "exit_status": "completed",
@@ -305,13 +305,20 @@
       "exit_amount_basis": "reported_deal_value",
       "exit_details": "2026-06-01 Bainへ100%売却完了。報道価格2000億円（公式非開示）。",
       "buyer_financing": "買い手資金の内訳未確認。",
-      "observation": "取得時事業価額と売却時報道価額の性質が異なり、CVC投資リターンは算出しない。",
+      "observation": "取得時事業価額と売却時報道価額の性質が異なり、CVC投資リターンは算出しない。 上場を2回取りやめ、ファンド間売却へ。2025年度調整後EBITDA193億円（前年比16.2%増）、海外売上比率58%。IPO取消しを業績悪化や損失と同一視しない。",
       "source_urls": [
         "https://www.baincapital.co.jp/sites/default/files/2026-06/Finetoday_Closing_PressRelease__JP_EN.pdf",
         "https://www.reuters.com/world/asia-pacific/cvc-sell-personal-care-business-finetoday-bain-capital-129-billion-deal-source-2026-02-02/",
         "https://corp.shiseido.com/en/ir/pdf/ir20210209_767.pdf",
         "https://www.finetoday.com/en/news/2021/07/01/start/",
-        "https://www.cvc.com/media/news/2026/cvc-capital-partners-completes-the-sale-of-leading-personal-care-business-finetoday-to-bain-capital-1"
+        "https://www.cvc.com/media/news/2026/cvc-capital-partners-completes-the-sale-of-leading-personal-care-business-finetoday-to-bain-capital-1",
+        "https://www.finetoday.com/en/news/newsrelease/20220801/",
+        "https://www.finetoday.com/en/news/newsrelease/20230403/",
+        "https://www.finetoday.com/en/news/newsrelease/20231201/",
+        "https://www.jpx.co.jp/news/1021/20241202-11.html",
+        "https://www.jpx.co.jp/news/1021/20251020-12.html",
+        "https://note.finetoday.com/n/n41b580e55e29?hl=en-US",
+        "https://www.cvc.com/media/news/2026/cvc-capital-partners-completes-the-sale-of-leading-personal-care-business-finetoday-to-bain-capital-1/"
       ],
       "last_checked": "2026-12-21"
     },
@@ -354,7 +361,7 @@
       "entry_date": "2024",
       "entry_amount": null,
       "entry_amount_basis": null,
-      "entry_history": "旧ユニゾホテルを取得、マリオットのFour Points Flexブランドに改装。",
+      "entry_history": "2023年経営破綻したユニゾから2024年に14ホテルを取得。改装・マリオットブランド導入、16ホテルへ拡大。",
       "exit_announced_date": "2026-09-24",
       "exit_completed_date": null,
       "exit_status": "completed",
@@ -363,11 +370,12 @@
       "exit_amount_basis": null,
       "exit_details": "2026-09-24 KKR売却完了発表、GICが買い手と報道。",
       "buyer_financing": "未確認。",
-      "observation": "価格報道1250億円と2000億円の不一致、金額欄はnull。",
+      "observation": "価格報道1250億円と2000億円の不一致、金額欄はnull。 売却後もKKRのK+ Hospitality Managementが運営継続。売却価額1250億円と2000億円の異なる報道、公式非開示。",
       "source_urls": [
         "https://media.kkr.com/news-details?news_id=1c05e494-0a4f-496f-a32f-80a00afac156",
         "https://sg.finance.yahoo.com/news/gic-acquires-16-marriott-run-205321896.html",
-        "https://www.mingtiandi.com/real-estate/finance/singapores-gic-buys-16-japan-hotels-from-kkr-for-1-3b/"
+        "https://www.mingtiandi.com/real-estate/finance/singapores-gic-buys-16-japan-hotels-from-kkr-for-1-3b/",
+        "https://www.businesstimes.com.sg/property/gic-acquires-16-marriott-run-hotels-japan-about-us800-million/"
       ],
       "last_checked": "2026-12-21"
     },
@@ -523,7 +531,7 @@
       "entry_date": "2017–2018",
       "entry_amount": null,
       "entry_amount_basis": null,
-      "entry_history": "日立国際電気の買収を起点に半導体製造装置事業分離、2023年IPO、その後段階的売却。",
+      "entry_history": "2017–18年、日立国際電気買収を起点に半導体製造装置事業分離。2019年Applied Materials向け売却契約、2021年3月に未決済のまま失効。2023年IPO、その後段階的売却。",
       "exit_announced_date": "2026-05-19",
       "exit_completed_date": null,
       "exit_status": "completed",
@@ -537,14 +545,15 @@
         "https://www.kokusai-electric.com/en/company/history",
         "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260519/20260519541026.pdf",
         "https://f.irbank.net/pdf/E37488/etc/S100Y5A4.pdf",
-        "https://www.stblaw.com/kkr-completes-block-trade-of-shares-of-kokusai-electric/"
+        "https://www.stblaw.com/kkr-completes-block-trade-of-shares-of-kokusai-electric/",
+        "https://www.kokusai-electric.com/en/news/document/395"
       ],
       "last_checked": "2026-12-21"
     },
     {
       "deal_id": "KIOXIA_PARTIAL",
       "asset": "キオクシアHD（部分売却）",
-      "seller": "Bain Capital-related BCPE Pangea Cayman 2",
+      "seller": "Bain Capital-related BCPE Pangea Cayman1A, L.P. (joint filing by Cayman2)",
       "buyer": "Market investors (not identified)",
       "buyer_region": null,
       "sector": "manufacturing",
@@ -559,16 +568,20 @@
       "exit_amount": null,
       "exit_currency": null,
       "exit_amount_basis": null,
-      "exit_details": "2026年6月のBCPE Pangea Cayman 2保有比率18.16%→14.17%とする報告。9月30日の公式大株主名簿では14.53%。",
+      "exit_details": "6月16日提出の変更報告書要約では共同保有18.16%→14.17%。Cayman1A自身3.99%→0%、Cayman2は14.17%（7740万株）で不変。9月末Cayman2の14.53%は自己株控除後。Bain幹部は7月に自社持分の売却終了を表明。11月20日SK hynixが保有転換社債からCayman2 129000株へ転換、Bain関連会社から1001株を1億円で取得し同社を100%保有する計画（キオクシア間接約14.1%）をSEC開示。12月4日予定、決済の一次資料未確認。",
       "buyer_financing": "市場購入者不明。",
-      "observation": "日付・分母・直接保有及びファンド保有を区別。全面撤退とは扱わない。",
+      "observation": "日付・分母・直接保有及びファンド保有を区別。全面撤退とは扱わない。 経済的持分の売却と名義上の投資会社保有を分ける。SK hynixは2018年から投資しており、2026年の転換を新規現金投資として計上しない。",
       "source_urls": [
         "https://www.kioxia-holdings.com/content/dam/kioxia/shared/about/news/2017/asset/20170928_1.pdf",
         "https://www.baincapital.com/technology/case-studies/kioxia.html",
         "https://s.kabutan.jp/news/n202606161077/",
         "https://maonline.jp/articles/sh-s100ybt0",
         "https://www.kioxia-holdings.com/content/dam/kioxia-hd/en-jp/ir/library/securities/asset/Semi-Annual-Securities-Report-FY2026-EN.pdf",
-        "https://www.kioxia-holdings.com/en-jp/ir/stock/outline.html"
+        "https://www.kioxia-holdings.com/en-jp/ir/stock/outline.html",
+        "https://www.kioxia-holdings.com/content/dam/kioxia-hd/en-jp/ir/library/securities/asset/Annual-Securities-Report-FY2025-EN.pdf",
+        "https://www.sec.gov/Archives/edgar/data/2120882/000119312526469266/d79768d6k.htm",
+        "https://www.reuters.com/world/asia-pacific/sk-hynix-become-top-shareholder-rival-kioxia-after-bond-conversion-2026-11-20/",
+        "https://www.japantimes.co.jp/business/2026/07/09/companies/bain-exits-kioxia-big-returns/"
       ],
       "last_checked": "2026-12-21"
     },
@@ -641,7 +654,7 @@
       "entry_date": "2024-03",
       "entry_amount": 10700000000,
       "entry_amount_basis": "JPY prior seller announced gross property sale price",
-      "entry_history": "CapitaLand Ascott TrustからAXEが大阪3ホテルを取得（2023年発表、2024年3月完了との報道）。",
+      "entry_history": "CapitaLand Ascott Trustから2024年3月に大阪3ホテル取得（107億円、2023年売り手公表）。2施設は2020年から休業、IHG Garnerブランドに改装・2025年1月再開業（報道）。",
       "exit_announced_date": "2026-07-31",
       "exit_completed_date": "2026-07-31",
       "exit_status": "reported_completed",
