@@ -1,0 +1,100 @@
+{
+  "review_date": "2026-12-21",
+  "batch": 4,
+  "method": "Targeted official disclosures and targeted searches for sovereign wealth funds and public pension investors; no claim of exhaustive coverage or of capital origin beyond disclosed sponsor or LP relationships.",
+  "new_record_ids": [
+    "TRIALGIC",
+    "SUGIHDGIC",
+    "SAZABY",
+    "NII_OQCI",
+    "RECRUITEDU",
+    "ASUENE",
+    "SAMTY628",
+    "PCPMARUNOUCHI",
+    "GAIANIXX",
+    "HEARTBEATS"
+  ],
+  "corrected_record_ids": [
+    "ABERDEEN"
+  ],
+  "new_funding_records": [
+    "OQCI",
+    "JDPV",
+    "SC_CPP_HOTEL",
+    "LLJMP"
+  ],
+  "excluded_or_deferred": [
+    {
+      "target": "Sankei Real Estate Inc. (2972)",
+      "investor": "GIC; Tosei",
+      "status": "failed",
+      "reason": "May 2026 offer failed minimum acceptance. December successful TOB was by City Index Fifth, not GIC. Exclude from overseas acquisition totals.",
+      "sources": [
+        "https://www.ares.or.jp/action/monthly/pdf/ares_monthly_report_202606.pdf",
+        "https://www.newsweekjapan.jp/articles/-/322885",
+        "https://www.newsweekjapan.jp/articles/-/343314"
+      ]
+    },
+    {
+      "target": "Akita 500MW AI data center",
+      "investor": "Mubadala (reported)",
+      "status": "under_consideration",
+      "reason": "Reported potential JPY1tn project, no definitive investment verified. Project size is not Mubadala commitment.",
+      "sources": [
+        "https://www.japantimes.co.jp/business/2026/08/06/uae-fund-data-center/",
+        "https://www.datacenterdynamics.com/en/news/uaes-mubadala-considers-investing-in-500mw-bitgrit-s2-data-center-in-akita-japan/"
+      ]
+    },
+    {
+      "target": "PayPay IPO",
+      "investor": "Abu Dhabi Investment Authority; Qatar Holding; Visa",
+      "status": "indicated_interest_only",
+      "reason": "SEC prospectus says combined indication of interest up to USD220m, but final investor-specific allocation not verified; IPO closing alone does not establish participation.",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/2080845/000208084526000001/d941409d424b4.htm",
+        "https://about.paypay.ne.jp/en/pr/20260330/01/"
+      ]
+    },
+    {
+      "target": "Tride",
+      "investor": "Vertex Ventures Japan",
+      "status": "hold",
+      "reason": "Official July 2026 article confirms investment but actual date not established.",
+      "sources": [
+        "https://vertexventures.jp/en/news/tride-microled"
+      ]
+    },
+    {
+      "target": "WHI Holdings",
+      "investor": "GIC; Bain Capital",
+      "status": "possible_exit",
+      "reason": "Reported review of IPO or sale, not signed or completed exit.",
+      "sources": [
+        "https://www.reuters.com/world/asia-pacific/bain-gic-explore-ipo-or-sale-japans-whi-valuation-about-32-billion-sources-say-2026-10-06/"
+      ]
+    },
+    {
+      "target": "DBJ/Seviora",
+      "investor": "Temasek-linked Seviora",
+      "status": "out_of_scope",
+      "reason": "December 2026 fund targets Southeast Asian companies, not Japanese assets.",
+      "sources": [
+        "https://www.dbj.jp/en/news/20261208_628.html"
+      ]
+    },
+    {
+      "target": "Norges Bank Investment Management (Norway GPFG)",
+      "status": "context_only",
+      "reason": "June 2026 country portfolio stock of NOK 1389.3bn (6.05%) is not 2026 acquisition flows. Tokyo real estate office closure process announced in 2025; no specific 2026 new real estate acquisition verified.",
+      "sources": [
+        "https://www.nbim.no/en/news-and-insights/reports/2026/half-year-report-2026",
+        "https://www.nbim.no/en/news-and-insights/the-press/press-releases/2025/closing-the-real-estate-office-in-tokyo/"
+      ]
+    }
+  ],
+  "coverage_gaps": [
+    "No additional specific completed 2026 acquisitions verified for PIF, KIA, Mubadala or ADIA in this targeted batch; this does not imply no Japanese exposure.",
+    "Parent/LP backing is not equivalent to direct ownership or the full transaction amount. Global SWFs and pension funds do not necessarily disclose all purchases."
+  ],
+  "notes": "No change to automated RSS investor rotation. Four capital commitment records live separately."
+}
