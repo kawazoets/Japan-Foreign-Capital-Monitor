@@ -700,16 +700,20 @@
       "seller": "Blackstone-led shareholders",
       "transaction_type": "divestment",
       "announced_date": "2026-06-07",
-      "completed_date": null,
-      "status": "agreed",
-      "amount": 44800000000,
+      "completed_date": "2026-07-01",
+      "status": "completed",
+      "amount": 44775000000,
       "currency": "JPY",
-      "amount_basis": "reported_deal_value",
+      "amount_basis": "official_business_combination_total_equity_consideration",
       "scope": "fund_or_institutional",
       "sources": [
-        "https://www.globenewswire.com/news-release/2026/06/07/3307757/0/en/gni-group-to-acquire-ayumi-pharmaceutical-holdings-expanding-its-position-as-a-global-biopharmaceutical-company.html"
+        "https://www.globenewswire.com/news-release/2026/06/07/3307757/0/en/gni-group-to-acquire-ayumi-pharmaceutical-holdings-expanding-its-position-as-a-global-biopharmaceutical-company.html",
+        "https://www.blackstone.com/news/press/blackstone-signs-definitive-agreement-to-acquire-ayumi-pharmaceutical/",
+        "https://fs2.magicalir.net/tdnet/2026/2160/20260604563627.pdf",
+        "https://fs2.magicalir.net/tdnet/2026/2160/20260701585574.pdf",
+        "https://fs2.magicalir.net/tdnet/2026/2160/20260813520103.pdf"
       ],
-      "notes": "Foreign seller Blackstone-led shareholders; count outbound sale, not inbound acquisition.",
+      "notes": "Blackstone announced acquisition from Unison Capital and M3 in March 2019. GNI completed 100% acquisition on July 1, 2026. Aug 13 accounts disclose JPY44,775m total, JPY18,004m cash + JPY26,770m GNI shares (rounding). Combined sellers; Blackstone vehicle received 6,982,004 newly issued GNI shares. June 5 filing planned JPY20bn one-year bullet loan with Mizuho and SBI Shinsei; exposure retained via GNI shares, not all cash exit.",
       "last_checked": "2026-12-21"
     },
     {
@@ -723,16 +727,20 @@
       "seller": "Carlyle",
       "transaction_type": "divestment",
       "announced_date": "2026-03-19",
-      "completed_date": null,
-      "status": "agreed",
-      "amount": null,
-      "currency": null,
-      "amount_basis": null,
+      "completed_date": "2026-04-24",
+      "status": "completed",
+      "amount": 39300000000,
+      "currency": "JPY",
+      "amount_basis": "official_announced_additional_77_2_percent_stake_consideration",
       "scope": "fund_or_institutional",
       "sources": [
-        "https://www.carlyle.com/media-room/news-release-archive/carlyle-sell-kanamel-nippon-television"
+        "https://www.carlyle.com/media-room/news-release-archive/carlyle-sell-kanamel-nippon-television",
+        "https://www.carlyle.com/ja/media-room/news-release-archive/carlyle-completes-acquisition-aoi-tyo-holdings",
+        "https://www.ntvhd.co.jp/data_cms/pdf/news/20260319-3.pdf",
+        "https://www.ntvhd.co.jp/pdf/ir/meeting/93_1.pdf",
+        "https://www.ntvhd.co.jp/data_cms/pdf/ir/presentation/20261105.pdf"
       ],
-      "notes": "Seller Carlyle; domestic buyer.",
+      "notes": "Carlyle acquired former AOI TYO Holdings in 2021; Nippon Television invested JPY9bn for initial 22.8% in April 2025, then acquired additional 77.2% for announced JPY39.3bn in April 2026; cumulative investment JPY48.3bn, not 2026 exit amount alone. Completed April 24 per NTV AGM notice.",
       "last_checked": "2026-12-21"
     },
     {
@@ -746,16 +754,19 @@
       "seller": "Carlyle",
       "transaction_type": "divestment",
       "announced_date": "2026-01-29",
-      "completed_date": null,
-      "status": "agreed",
-      "amount": null,
-      "currency": null,
-      "amount_basis": null,
+      "completed_date": "2026-04-23",
+      "status": "completed",
+      "amount": 76696000000,
+      "currency": "JPY",
+      "amount_basis": "official_acquisition_cost_cash_subject_to_price_adjustment_as_reported_may_2026",
       "scope": "fund_or_institutional",
       "sources": [
-        "https://www.carlyle.com/zh-hans/node/39721"
+        "https://www.carlyle.com/zh-hans/node/39721",
+        "https://www.carlyle.com/media-room/news-release-archive/carlyle-sell-iwasaki-electric-stanley-electric",
+        "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260423/20260423509198.pdf",
+        "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260512/20260511523103.pdf"
       ],
-      "notes": "Seller Carlyle; domestic buyer.",
+      "notes": "Carlyle took Iwasaki private in 2023. Stanley completed 100% acquisition April 23, 2026; May 12 results disclose JPY76,696m cash acquisition cost subject to contract price adjustment. Stanley borrowed JPY70bn from SMBC/MUFG on April 20; one-year bullet maturity April 20, 2027, unsecured/unguaranteed, financial covenant.",
       "last_checked": "2026-12-21"
     },
     {
@@ -866,7 +877,7 @@
       "currency": null,
       "amount_basis": null,
       "scope": "fund_or_institutional",
-      "notes": "Japanese business only: 12 terminals, over 450 tanks, 420,000 kL capacity. Korean sale is a separate transaction. Buyer nationality and closing unverified.",
+      "notes": "KKR acquired CTT in 2021 and expanded into Korea in 2023. Japanese business only: 12 terminals, over 450 tanks, 420,000 kL capacity. Korean sale is a separate transaction. Buyer nationality and closing unverified.",
       "last_checked": "2026-12-21",
       "id": "CTT",
       "name_ja": "セントラル・タンクターミナル",
@@ -1383,7 +1394,7 @@
       "currency": "JPY",
       "amount_basis": "reported_deal_value",
       "scope": "fund_or_institutional",
-      "notes": "Agreement reported August 20; September report and Savills Q4 transaction review identify domestic consortium and JPY230bn reported price; no party confirmation located. Exact closing date unverified. Foreign-to-domestic exit, not new foreign acquisition.",
+      "notes": "GIC acquired office component from Secured Capital in October 2014 for reported JPY180bn, not disclosed by GIC. Agreement reported Aug 20, 2026; subsequent reported sale value approx JPY230bn; domestic consortium reported. No party confirmation on sale consideration/closing date located. Price change is gross nominal asset price comparison, not investor return.",
       "last_checked": "2026-12-21",
       "id": "PCPMARUNOUCHI",
       "name_ja": "パシフィックセンチュリープレイス丸の内（オフィス8–31階）",
@@ -1395,7 +1406,9 @@
       "sources": [
         "https://www.mingtiandi.com/real-estate/finance/gic-selling-office-floors-at-tokyo-tower-to-kenedix-for-up-to-1-5b/",
         "https://pdf.savills.asia/capital-market/capital-signals-q4-2026.pdf",
-        "https://www.stockopedia.com/share-prices/hulic-TYO%3A3003/news/brief-hulic-led-company-group-purchased-portion-of-pacific-century-place-marunouchi-building-in-central-tokyo-from-singapore-apos-s-gic-for-about-230-billion-yen-nikkei-says-01a08a99-c7ed-77ee-b84a-e2996df31010/"
+        "https://www.stockopedia.com/share-prices/hulic-TYO%3A3003/news/brief-hulic-led-company-group-purchased-portion-of-pacific-century-place-marunouchi-building-in-central-tokyo-from-singapore-apos-s-gic-for-about-230-billion-yen-nikkei-says-01a08a99-c7ed-77ee-b84a-e2996df31010/",
+        "https://www.gic.com.sg/newsroom/news/gic-acquires-office-component-of-pacific-century-place-marunouchi-in-tokyo/",
+        "https://www.businesstimes.com.sg/property/gic-mulls-tokyo-property-sale-several-hundred-billion-yen-sources"
       ]
     },
     {
