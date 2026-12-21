@@ -2,7 +2,7 @@
   "analysis_date": "2026-12-21",
   "source": {
     "path": "data/deals.json",
-    "blob_sha": "68b7ade5ab227d58734f6cda51c81f73e28c770e",
+    "blob_sha": "5fed06e478545320c25f1842aee602a2fc24d7e0",
     "register_record_count": 69
   },
   "methodology": {
@@ -1343,11 +1343,11 @@
     ],
     "status": [
       {
-        "label": "agreed",
+        "label": "completed",
         "count": 5
       },
       {
-        "label": "completed",
+        "label": "agreed",
         "count": 2
       },
       {
@@ -1362,10 +1362,10 @@
         "buyer": "GNI Group",
         "seller": "Blackstone-led shareholders",
         "buyer_region": "Japan",
-        "amount": 44800000000,
+        "amount": 44775000000,
         "currency": "JPY",
-        "amount_basis": "reported_deal_value",
-        "status": "agreed"
+        "amount_basis": "official_business_combination_total_equity_consideration",
+        "status": "completed"
       },
       {
         "id": "KANAMEL",
@@ -1373,10 +1373,10 @@
         "buyer": "Nippon Television",
         "seller": "Carlyle",
         "buyer_region": "Japan",
-        "amount": null,
-        "currency": null,
-        "amount_basis": null,
-        "status": "agreed"
+        "amount": 39300000000,
+        "currency": "JPY",
+        "amount_basis": "official_announced_additional_77_2_percent_stake_consideration",
+        "status": "completed"
       },
       {
         "id": "IWASAKI",
@@ -1384,10 +1384,10 @@
         "buyer": "Stanley Electric",
         "seller": "Carlyle",
         "buyer_region": "Japan",
-        "amount": null,
-        "currency": null,
-        "amount_basis": null,
-        "status": "agreed"
+        "amount": 76696000000,
+        "currency": "JPY",
+        "amount_basis": "official_acquisition_cost_cash_subject_to_price_adjustment_as_reported_may_2026",
+        "status": "completed"
       },
       {
         "id": "CTT",
