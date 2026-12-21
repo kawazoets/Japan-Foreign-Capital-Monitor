@@ -2,7 +2,7 @@
   "schema_version": 1,
   "country": "Japan",
   "snapshot_date": "2026-12-21",
-  "coverage": "Initial sample; not exhaustive. Includes prior-year announcements with 2026 completion and three additional divestments. Null means not verified or undisclosed; not zero.",
+  "coverage": "Selected public transactions, not exhaustive. Includes prior-year announcements with 2026 milestones, divestments, developments and adjacent operators (distinguished by transaction_type/scope). Null means not verified or undisclosed; not zero. Amount bases vary and must not be aggregated unadjusted.",
   "records": [
     {
       "id": "NSG",
@@ -64,16 +64,17 @@
       "transaction_type": "acquisition",
       "announced_date": "2026-03-31",
       "completed_date": null,
-      "status": "announced",
-      "amount": 490700000000,
+      "status": "tender_completed",
+      "amount": 528600000000,
       "currency": "JPY",
-      "amount_basis": "reported_deal_value",
+      "amount_basis": "officially_disclosed_total_purchase_price",
       "scope": "fund_or_institutional",
       "sources": [
         "https://www.sekisuichemical.com/news/2026/1450718_42831.html",
-        "https://www.jetro.go.jp/en/invest/investment_environment/ijre/report2026/ch2/sec5.html"
+        "https://www.jetro.go.jp/en/invest/investment_environment/ijre/report2026/ch2/sec5.html",
+        "https://tdnet-pdf.kabutan.jp/20261201/140120261201589287.pdf"
       ],
-      "notes": "TOB agreement announced, completion not verified.",
+      "notes": "KKR December 1 tender-offer filing identifies completed TOB and JPY 528.6bn total purchase price; supersedes earlier JETRO reported 490.7bn. Exact closing date not verified.",
       "last_checked": "2026-12-21"
     },
     {
@@ -229,15 +230,17 @@
       "transaction_type": "acquisition",
       "announced_date": "2026-01-23",
       "completed_date": null,
-      "status": "announced",
+      "status": "tender_completed",
       "amount": 371000000,
       "currency": "USD",
       "amount_basis": "tender_offer_announced_value",
       "scope": "fund_or_institutional",
       "sources": [
-        "https://eqtgroup.com/news/eqt-to-launch-usd-371-million-tender-offer-for-mamezo-2026-01-23"
+        "https://eqtgroup.com/news/eqt-to-launch-usd-371-million-tender-offer-for-mamezo-2026-01-23",
+        "https://mamezo.tech/cms/wp-content/uploads/2026/05/2026.03.11-1.pdf",
+        "https://www.nihon-ma.co.jp/news/20260311_202A-31/"
       ],
-      "notes": "Latest completion not verified.",
+      "notes": "TOB ended March 10, result released March 11 confirming success. Exact settlement or legal completion date not verified.",
       "last_checked": "2026-12-21"
     },
     {
@@ -413,18 +416,20 @@
       "buyer_region": "Singapore",
       "seller": null,
       "transaction_type": "acquisition",
-      "announced_date": "2026-05-11",
+      "announced_date": "2026-03-24",
       "completed_date": null,
       "status": "completed",
-      "amount": 156000000000,
+      "amount": 76400000000,
       "currency": "JPY",
-      "amount_basis": "whole_asset_value",
+      "amount_basis": "49_percent_stake_purchase_consideration",
       "scope": "fund_or_institutional",
       "sources": [
-        "https://www.jll.com/en-jp/newsroom/jll-cm-advises-on-largest-data-center-transaction-in-osaka"
+        "https://www.jll.com/en-jp/newsroom/jll-cm-advises-on-largest-data-center-transaction-in-osaka",
+        "https://www.capitaland.com/en/investment/about-us/cli-by-the-numbers.html"
       ],
-      "notes": "100% asset value, not purchaser stake consideration.",
-      "last_checked": "2026-12-21"
+      "notes": "Buyer acquired 49% interest for JPY 76.4bn; whole asset valuation JPY 156bn retained separately. Exact closing date not verified.",
+      "last_checked": "2026-12-21",
+      "whole_asset_value_jpy": 156000000000
     },
     {
       "id": "KKRHOTEL",
@@ -439,15 +444,16 @@
       "announced_date": "2026-09-24",
       "completed_date": null,
       "status": "completed",
-      "amount": 125000000000,
-      "currency": "JPY",
-      "amount_basis": "reported_deal_value",
+      "amount": null,
+      "currency": null,
+      "amount_basis": null,
       "scope": "fund_or_institutional",
       "sources": [
         "https://media.kkr.com/news-details?news_id=1c05e494-0a4f-496f-a32f-80a00afac156",
-        "https://sg.finance.yahoo.com/news/gic-acquires-16-marriott-run-205321896.html"
+        "https://sg.finance.yahoo.com/news/gic-acquires-16-marriott-run-205321896.html",
+        "https://www.mingtiandi.com/real-estate/finance/singapores-gic-buys-16-japan-hotels-from-kkr-for-1-3b/"
       ],
-      "notes": "Seller KKR; GIC identity and amount reported, not named by seller; count once as foreign-to-foreign.",
+      "notes": "KKR seller confirmed; GIC buyer reported, not named by KKR. Reported prices differ (JPY 125bn and JPY 200bn); no official figure established. Count once as foreign-to-foreign reported.",
       "last_checked": "2026-12-21"
     },
     {
@@ -748,6 +754,174 @@
       ],
       "notes": "Seller Carlyle; domestic buyer.",
       "last_checked": "2026-12-21"
+    },
+    {
+      "seller": "House Foods (via planned issuer share buyback); public shareholders",
+      "transaction_type": "acquisition",
+      "announced_date": "2026-11-30",
+      "completed_date": null,
+      "status": "announced",
+      "amount": null,
+      "currency": null,
+      "amount_basis": null,
+      "scope": "fund_or_institutional",
+      "notes": "Proposed TOB at JPY 1,250 per share; House Foods shares expected to be purchased by Ichibanya after consolidation. Not completed; aggregate consideration not verified.",
+      "last_checked": "2026-12-21",
+      "id": "ICHIBANYA",
+      "name_ja": "壱番屋",
+      "name_en": "Ichibanya",
+      "sector": "consumer",
+      "subsector": "restaurant franchises",
+      "buyer": "KKR",
+      "buyer_region": "US",
+      "sources": [
+        "https://media.kkr.com/news-details?news_id=a3f5f68f-792d-44c6-9a02-4657bd7ce4d9"
+      ]
+    },
+    {
+      "seller": "Sapporo Holdings",
+      "transaction_type": "acquisition",
+      "announced_date": "2025-12-24",
+      "completed_date": null,
+      "status": "partially_completed",
+      "amount": 477000000000,
+      "currency": "JPY",
+      "amount_basis": "enterprise_value",
+      "scope": "fund_or_institutional",
+      "notes": "Full transaction EV JPY 477bn; equity value JPY 374.6bn. First closing on 2026-06-01 (51% voting rights) verified in corrected semiannual filing; remaining 29% and 20% scheduled 2028 and 2029. No full completion yet.",
+      "last_checked": "2026-12-21",
+      "id": "SAPPORORE",
+      "name_ja": "サッポロ不動産開発",
+      "name_en": "Sapporo Real Estate",
+      "sector": "real_estate",
+      "subsector": "commercial mixed-use property company",
+      "buyer": "PAG; KKR",
+      "buyer_region": "Hong Kong; US",
+      "sources": [
+        "https://www.sapporo-re.jp/news-release/2025/12245605/",
+        "https://www.sapporoholdings.jp/ir/event/calendar/items/202512_TD_setsumei.pdf",
+        "https://ticker-code.com/disclosure/edinet/S100ZBHM"
+      ],
+      "first_closing_date": "2026-06-01"
+    },
+    {
+      "seller": null,
+      "transaction_type": "acquisition",
+      "announced_date": null,
+      "completed_date": null,
+      "status": "invested",
+      "amount": null,
+      "currency": null,
+      "amount_basis": null,
+      "scope": "fund_or_institutional",
+      "notes": "Official portfolio lists active investment in October 2026; exact completion date and amount not verified.",
+      "last_checked": "2026-12-21",
+      "id": "BAUDROIE",
+      "name_ja": "ボードルア",
+      "name_en": "Baudroie",
+      "sector": "technology",
+      "subsector": "IT infrastructure and network integration",
+      "buyer": "Bain Capital",
+      "buyer_region": "US",
+      "sources": [
+        "https://www.baincapital.co.jp/portfolio/baudroie?language_content_entity=ja",
+        "https://www.baincapital.co.jp/news/zhushihuishehotoruazhengquankoto4413nozhuquandengniduisuru"
+      ],
+      "investment_month": "2026-10"
+    },
+    {
+      "seller": null,
+      "transaction_type": "acquisition",
+      "announced_date": null,
+      "completed_date": null,
+      "status": "invested",
+      "amount": null,
+      "currency": null,
+      "amount_basis": null,
+      "scope": "fund_or_institutional",
+      "notes": "Official portfolio lists active investment in April 2026; exact transaction date and consideration not verified.",
+      "last_checked": "2026-12-21",
+      "id": "INFORICH",
+      "name_ja": "INFORICH（ChargeSPOT）",
+      "name_en": "INFORICH",
+      "sector": "consumer",
+      "subsector": "mobile battery sharing",
+      "buyer": "Bain Capital",
+      "buyer_region": "US",
+      "sources": [
+        "https://www.baincapital.co.jp/portfolio/inforich?language_content_entity=ja"
+      ],
+      "investment_month": "2026-04"
+    },
+    {
+      "seller": "KKR",
+      "transaction_type": "divestment",
+      "announced_date": "2026-09-29",
+      "completed_date": null,
+      "status": "agreed",
+      "amount": null,
+      "currency": null,
+      "amount_basis": null,
+      "scope": "fund_or_institutional",
+      "notes": "Japanese business only: 12 terminals, over 450 tanks, 420,000 kL capacity. Korean sale is a separate transaction. Buyer nationality and closing unverified.",
+      "last_checked": "2026-12-21",
+      "id": "CTT",
+      "name_ja": "セントラル・タンクターミナル",
+      "name_en": "Central Tank Terminal",
+      "sector": "infrastructure",
+      "subsector": "industrial liquid storage terminals",
+      "buyer": "Undisclosed institutional investor(s)",
+      "buyer_region": null,
+      "sources": [
+        "https://media.kkr.com/news-details?news_id=0a41b808-92b5-43a8-864e-5ed7df9419fc"
+      ]
+    },
+    {
+      "seller": null,
+      "transaction_type": "acquisition",
+      "announced_date": "2026-07-08",
+      "completed_date": null,
+      "status": "completed",
+      "amount": null,
+      "currency": null,
+      "amount_basis": null,
+      "scope": "fund_or_institutional",
+      "notes": "Acquisition announced July 8, published July 10; property name and exact closing date not disclosed.",
+      "last_checked": "2026-12-21",
+      "id": "SCHOTEL",
+      "name_ja": "新宿の206室ホテル",
+      "name_en": "Shinjuku 206-room hotel",
+      "sector": "hospitality",
+      "subsector": "hotels",
+      "buyer": "SC Capital Partners (Japan Hospitality Fund)",
+      "buyer_region": "Singapore",
+      "sources": [
+        "https://www.sccpasia.com/sc-capital-partners-acquires-prime-hotel-in-central-tokyo/",
+        "https://www.sccpasia.com/contact-us/"
+      ]
+    },
+    {
+      "seller": null,
+      "transaction_type": "project_investment",
+      "announced_date": "2026-07-08",
+      "completed_date": null,
+      "status": "financial_close",
+      "amount": null,
+      "currency": null,
+      "amount_basis": null,
+      "scope": "fund_or_institutional",
+      "notes": "Equity sponsor; financing reached financial close, not an acquisition of a completed asset. Long-term tolling agreement with two Japanese investment-grade companies; senior lender Sumitomo Mitsui Trust Bank.",
+      "last_checked": "2026-12-21",
+      "id": "JUNIPER",
+      "name_ja": "九州の系統用蓄電事業",
+      "name_en": "Kyushu battery energy storage project",
+      "sector": "infrastructure",
+      "subsector": "battery storage",
+      "buyer": "Juniper Assets",
+      "buyer_region": "Asia",
+      "sources": [
+        "https://juniperassets.com/2026/07/juniper-assets-closes-kyushu-battery-energy-storage-investment-backed-by-toll-agreement/"
+      ]
     }
   ]
 }
