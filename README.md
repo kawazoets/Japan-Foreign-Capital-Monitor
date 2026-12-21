@@ -10,6 +10,8 @@ This public research register tracks Japanese corporate acquisitions, real estat
 - [Review batch 2](data/reviews/2026-12-21.json) [review batch 3](data/reviews/2026-12-21-batch-03.json) [review batch 4](data/reviews/2026-12-21-batch-04.json) and [review batch 5](data/reviews/2026-12-21-batch-05.json) — source verification decisions and deferred leads.
 - [Investor watchlist](config/investors.json) — 50 candidate investment organizations; not a claim all invest in Japan.
 
+- [Year-end analysis snapshot](data/analysis/2026-12-21.json) and [Japanese summary](reports/2026-12-21-summary-ja.md) — sector, sponsor, region, reported transaction scale and exit analysis of the selected register; 53 core cases plus separately classified context and divestments.
+
 ## Coverage and methodology
 - Initial focus: deals announced in 2026 and deals announced earlier whose completion fell in 2026. Expand coverage back to 2020 only as sources permit.
 - Prioritize official investor and target releases, Japanese exchange disclosures and JETRO. Use reputable financial press for figures not officially disclosed; record the source and label estimates.
