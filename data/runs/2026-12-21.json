@@ -1,0 +1,79 @@
+{
+  "date_jst": "2026-12-21",
+  "queries_attempted": 14,
+  "queries_succeeded": 14,
+  "new_candidates": 168,
+  "total_candidates": 168,
+  "selected_investors": [
+    "Starwood Capital Group",
+    "Warburg Pincus",
+    "Advent International",
+    "Ares Management",
+    "PIMCO",
+    "PGIM",
+    "Brookfield Asset Management",
+    "CPP Investments",
+    "OMERS",
+    "CDPQ / La Caisse"
+  ],
+  "results": [
+    {
+      "query": "\"Starwood Capital Group\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 0
+    },
+    {
+      "query": "\"Warburg Pincus\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 13
+    },
+    {
+      "query": "\"Advent International\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 11
+    },
+    {
+      "query": "\"Ares Management\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 10
+    },
+    {
+      "query": "\"PIMCO\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 1
+    },
+    {
+      "query": "\"PGIM\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 12
+    },
+    {
+      "query": "\"Brookfield Asset Management\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 23
+    },
+    {
+      "query": "\"CPP Investments\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 13
+    },
+    {
+      "query": "\"OMERS\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 0
+    },
+    {
+      "query": "\"CDPQ / La Caisse\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 0
+    },
+    {
+      "query": "Japan (\"private equity\" OR \"sovereign wealth fund\") (acquisition OR stake OR divestment) when:14d",
+      "result_count": 36
+    },
+    {
+      "query": "日本 (外資ファンド OR 海外投資ファンド) (買収 OR 出資 OR 売却) when:14d",
+      "result_count": 4
+    },
+    {
+      "query": "Japan (logistics OR hotel OR data center OR infrastructure) fund acquisition when:14d",
+      "result_count": 39
+    },
+    {
+      "query": "日本 (投資ファンド OR 外資) (TOB OR 非公開化 OR 事業買収) when:14d",
+      "result_count": 20
+    }
+  ],
+  "errors": [],
+  "status": "ok"
+}
