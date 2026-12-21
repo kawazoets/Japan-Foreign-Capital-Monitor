@@ -142,9 +142,16 @@
       "scope": "fund_or_institutional",
       "sources": [
         "https://www.baincapital.co.jp/sites/default/files/2026-06/Finetoday_Closing_PressRelease__JP_EN.pdf",
-        "https://www.reuters.com/world/asia-pacific/cvc-sell-personal-care-business-finetoday-bain-capital-129-billion-deal-source-2026-02-02/"
+        "https://www.reuters.com/world/asia-pacific/cvc-sell-personal-care-business-finetoday-bain-capital-129-billion-deal-source-2026-02-02/",
+        "https://www.finetoday.com/en/news/newsrelease/20220801/",
+        "https://www.finetoday.com/en/news/newsrelease/20230403/",
+        "https://www.finetoday.com/en/news/newsrelease/20231201/",
+        "https://www.jpx.co.jp/news/1021/20241202-11.html",
+        "https://www.jpx.co.jp/news/1021/20251020-12.html",
+        "https://note.finetoday.com/n/n41b580e55e29?hl=en-US",
+        "https://www.cvc.com/media/news/2026/cvc-capital-partners-completes-the-sale-of-leading-personal-care-business-finetoday-to-bain-capital-1/"
       ],
-      "notes": "Seller CVC; price from reporting, not official.",
+      "notes": "Seller CVC; price from reporting, not official. 2022 manufacturing transfer agreement; Kuki and Vietnam factories transferred in 2023, integrating production and sales. On 2024-12-02 and 2025-10-20 TSE cancelled approved listings on company request (Prime then Standard). FY2025 adjusted EBITDA JPY19.3bn (+16.2% YoY), overseas sales ratio 58% according to company's report. Initial 2021 JPY160bn business transaction and 2026 reported JPY200bn are not comparable fund equity amounts.",
       "last_checked": "2026-12-21"
     },
     {
@@ -452,9 +459,10 @@
       "sources": [
         "https://media.kkr.com/news-details?news_id=1c05e494-0a4f-496f-a32f-80a00afac156",
         "https://sg.finance.yahoo.com/news/gic-acquires-16-marriott-run-205321896.html",
-        "https://www.mingtiandi.com/real-estate/finance/singapores-gic-buys-16-japan-hotels-from-kkr-for-1-3b/"
+        "https://www.mingtiandi.com/real-estate/finance/singapores-gic-buys-16-japan-hotels-from-kkr-for-1-3b/",
+        "https://www.businesstimes.com.sg/property/gic-acquires-16-marriott-run-hotels-japan-about-us800-million/"
       ],
-      "notes": "KKR seller confirmed; GIC buyer reported, not named by KKR. Reported prices differ (JPY 125bn and JPY 200bn); no official figure established. Count once as foreign-to-foreign reported.",
+      "notes": "KKR seller confirmed; GIC buyer reported, not named by KKR. Reported prices differ (JPY 125bn and JPY 200bn); no official figure established. Count once as foreign-to-foreign reported. Acquired 14 former UNIZO hotels in 2024, renovated and repositioned under Marriott Four Points Flex, expanded to 16. K+ Hospitality Management continues hotel operations after sale. Buyer and price unconfirmed officially; conflicting reported amounts JPY125bn and JPY200bn.",
       "last_checked": "2026-12-21"
     },
     {
@@ -1755,9 +1763,10 @@
         "https://www.kokusai-electric.com/en/company/history",
         "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260519/20260519541026.pdf",
         "https://f.irbank.net/pdf/E37488/etc/S100Y5A4.pdf",
-        "https://www.stblaw.com/kkr-completes-block-trade-of-shares-of-kokusai-electric/"
+        "https://www.stblaw.com/kkr-completes-block-trade-of-shares-of-kokusai-electric/",
+        "https://www.kokusai-electric.com/en/news/document/395"
       ],
-      "notes": "Originating 2017–18 Hitachi Kokusai transaction and semiconductor equipment carve-out; IPO 2023 and phased sales; final c.10.4% stake sold in May 2026. Adviser confirms gross JPY151.6bn. Buyer nationality unknown. Do not compare predecessor acquisition headline EV directly.",
+      "notes": "Originating 2017–18 Hitachi Kokusai transaction and semiconductor equipment carve-out; IPO 2023 and phased sales; final c.10.4% stake sold in May 2026. Adviser confirms gross JPY151.6bn. Buyer nationality unknown. Do not compare predecessor acquisition headline EV directly. 2019 Applied Materials strategic sale agreement expired without transfer in March 2021. IPO in 2023 followed by phased stake sales; final 24,692,000 shares sold May 2026, gross proceeds JPY151.6bn per counsel.",
       "last_checked": "2026-12-21"
     },
     {
@@ -1768,7 +1777,7 @@
       "subsector": "memory semiconductors",
       "buyer": "Market investors (not identified)",
       "buyer_region": null,
-      "seller": "Bain Capital-related BCPE Pangea Cayman 2",
+      "seller": "Bain Capital-related BCPE Pangea Cayman1A, L.P. (joint filing by Cayman2)",
       "transaction_type": "divestment",
       "announced_date": "2026-06-16",
       "completed_date": null,
@@ -1783,9 +1792,13 @@
         "https://s.kabutan.jp/news/n202606161077/",
         "https://maonline.jp/articles/sh-s100ybt0",
         "https://www.kioxia-holdings.com/content/dam/kioxia-hd/en-jp/ir/library/securities/asset/Semi-Annual-Securities-Report-FY2026-EN.pdf",
-        "https://www.kioxia-holdings.com/en-jp/ir/stock/outline.html"
+        "https://www.kioxia-holdings.com/en-jp/ir/stock/outline.html",
+        "https://www.kioxia-holdings.com/content/dam/kioxia-hd/en-jp/ir/library/securities/asset/Annual-Securities-Report-FY2025-EN.pdf",
+        "https://www.sec.gov/Archives/edgar/data/2120882/000119312526469266/d79768d6k.htm",
+        "https://www.reuters.com/world/asia-pacific/sk-hynix-become-top-shareholder-rival-kioxia-after-bond-conversion-2026-11-20/",
+        "https://www.japantimes.co.jp/business/2026/07/09/companies/bain-exits-kioxia-big-returns/"
       ],
-      "notes": "2018 acquisition of Toshiba Memory by Bain-led consortium: 2017 announced transaction value JPY2tn, not Bain equity. June 2026 reported share sales; filing summaries show 18.16% to 14.17%; September 30 company shareholder list shows 14.53% held by BCPE Pangea Cayman 2. Different dates/denominators may apply; no verified complete fund-group exit. Sale price unverified.",
+      "notes": "2018 acquisition of Toshiba Memory by Bain-led consortium: announced JPY2tn transaction, not Bain equity. Correction: June 16 filing summary shows combined holdings 18.16% to 14.17%; Cayman2 itself stayed 14.17% (77.4m shares); Cayman1A fell 3.99% to 0. March 31 annual report Bain-advised entities aggregate 21.87%, Cayman2 14.17%. September 30 Cayman2 14.53% excludes treasury shares. Bain managing partner said in July that Bain exited its stake. Distinguish fund's economic exit from Cayman2 registered ownership. SK hynix Nov 20 SEC filing describes conversion into 129,000 Cayman2 shares and purchase of 1,001 shares from Bain affiliate for JPY100m; expected 100% Cayman2, indirect approximately 14.1% Kioxia. Scheduled Dec 4; subsequent primary closing confirmation not found as of Dec 21. No new JPY2tn purchase in 2026. Price of June share sale unverified.",
       "last_checked": "2026-12-21"
     },
     {
@@ -1863,7 +1876,7 @@
         "https://www.mingtiandi.com/real-estate/finance/creal-finds-new-backers-for-osaka-hotels-purchased-from-hong-kongs-axe/",
         "https://tdnet-pdf.kabutan.jp/20261008/140120261008547730.pdf"
       ],
-      "notes": "Previous seller CapitaLand Ascott Trust announced JPY10.7bn sale in 2023, completed March 2024 per reports. AXE sale to CREAL reported JPY21bn July 31 2026; buyer loan JPY14.441bn from MUFG, variable rate, bullet January 31 2027; October disclosure planned partial early repayment on Dec 15 tied to sale of two hotels, actual repayment unverified. Nominal property price comparison, not AXE equity return.",
+      "notes": "Previous seller CapitaLand Ascott Trust announced JPY10.7bn sale in 2023, completed March 2024 per reports. AXE sale to CREAL reported JPY21bn July 31 2026; buyer loan JPY14.441bn from MUFG, variable rate, bullet January 31 2027; October disclosure planned partial early repayment on Dec 15 tied to sale of two hotels, actual repayment unverified. Nominal property price comparison, not AXE equity return. AXE renovated/repositioned under IHG Garner, reopening January 2025; two properties closed since 2020 per industry press.",
       "last_checked": "2026-12-21"
     }
   ]
