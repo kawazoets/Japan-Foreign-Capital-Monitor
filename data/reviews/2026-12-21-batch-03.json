@@ -1,0 +1,62 @@
+{
+  "review_date": "2026-12-21",
+  "batch": 3,
+  "method": "Targeted public source searches; official investor releases, portfolio listings and target or exchange disclosures. This batch is not a review of every RSS candidate.",
+  "new_record_ids": [
+    "CIFLAVORS",
+    "ALTEMIRA",
+    "SHARINGTECH",
+    "KMCT",
+    "BDL",
+    "FINSTANDARD",
+    "HUGE",
+    "NECDC",
+    "AVATAR24",
+    "JPSYSTEMS",
+    "ETVOS"
+  ],
+  "corrected_record_ids": [
+    "OSAKADC"
+  ],
+  "excluded_or_deferred": [
+    {
+      "target": "Makino Milling Machine",
+      "buyer": "MBK Partners",
+      "status": "cancelled",
+      "reason": "2026-04-30 withdrawal after Japanese government recommendation under FEFTA; excluded from completed or pending acquisitions.",
+      "sources": [
+        "https://www.jpx.co.jp/news/1023/20260430-16.html",
+        "https://www.mof.go.jp/public_relations/conference/my20260423.html"
+      ]
+    },
+    {
+      "target": "Tokyo C-NX",
+      "buyer": "Blackstone",
+      "status": "hold",
+      "reason": "Agreement announced in 2025; 2026 completion not independently verified.",
+      "sources": [
+        "https://www.blackstone.com/news/press/blackstone-announces-agreement-to-acquire-a-landmark-japan-logistics-asset-marking-the-largest-logistics-transaction-in-the-country-this-year/"
+      ]
+    },
+    {
+      "target": "TEPCO",
+      "buyer": "Potential KKR / Blackstone consortium",
+      "status": "hold",
+      "reason": "Reported negotiations, no binding deal confirmed.",
+      "sources": [
+        "https://www.reuters.com/legal/transactional/berkshire-backed-itochu-mitsubishi-among-trading-houses-interested-tepco-deal-2026-12-14/"
+      ]
+    }
+  ],
+  "suggested_watchlist_additions": [
+    "L Catterton",
+    "Longreach Group",
+    "Orchestra Private Equity",
+    "DigitalBridge",
+    "Avatar Capital Partners",
+    "SC Capital Partners",
+    "Juniper Assets"
+  ],
+  "watchlist_note": "Current discovery script rotates five groups of ten. Expanding beyond 50 requires adjusting the rotation; no automation change in this batch.",
+  "notes": "A completed divestment to a domestic buyer is separately labelled, not counted as foreign acquisition. Reported values, credit facility amounts and purchase prices must not be conflated."
+}
