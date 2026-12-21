@@ -1,6 +1,6 @@
 # 世界の巨大ファンドはいま日本の何を買っているのか？
 
-2026年12月21日集計。元データ：[data/deals.json](../data/deals.json)（blob SHA: `68b7ade5ab227d58734f6cda51c81f73e28c770e`）。詳細な集計・対象ID・分類対応表：[集計JSON](../data/analysis/2026-12-21.json)。
+2026年12月21日集計。元データ：[data/deals.json](../data/deals.json)（blob SHA: `5fed06e478545320c25f1842aee602a2fc24d7e0`）。詳細な集計・対象ID・分類対応表：[集計JSON](../data/analysis/2026-12-21.json)。
 
 ## 調査対象
 
@@ -101,9 +101,9 @@
 
 | 投資対象 | 売却側 | 買い手 | 状況 |
 |---|---|---|---|
-| あゆみ製薬 | Blackstone-led shareholders | GNI Group | 合意 |
-| KANAMEL | Carlyle | Nippon Television | 合意 |
-| 岩崎電気 | Carlyle | Stanley Electric | 合意 |
+| あゆみ製薬 | Blackstone-led shareholders | GNI Group | 完了 |
+| KANAMEL | Carlyle | Nippon Television | 完了 |
+| 岩崎電気 | Carlyle | Stanley Electric | 完了 |
 | セントラル・タンクターミナル | KKR | Undisclosed institutional investor(s) | 合意 |
 | ジャパンシステム・Blueship | Longreach Group | Nippon Comsys | 合意 |
 | エトヴォス | L Catterton | Marubeni Consumer Platform | 完了 |
@@ -111,7 +111,16 @@
 | 東京都内の賃貸住宅14物件（Weave・KKR共同事業） | Weave Living; KKR | Undisclosed Southeast Asian institutional investor (reported) | 完了（報道・公表資料ベース） |
 | タウンズ（体外診断用医薬品） | Trustar Capital Japan Partners III; TCJP III Co-Investment; Masaki Nonaka (CEO) | Kurabo Industries | 完了 |
 
-9件のうち日本側が買い手の取引は7件（合意4・完了または完了報道3）。全9件中5件は合意段階、4件は完了または完了報道。海外ファンドから国内の引き受け手への資産移動も観測する。これだけで海外資本の流出入や市場全体の傾向を断定しない。
+9件のうち日本側が買い手の取引は7件（合意1・完了または完了報道6）。全9件中2件は合意段階、7件は完了または完了報道。海外ファンドから国内の引き受け手への資産移動も観測する。これだけで海外資本の流出入や市場全体の傾向を断定しない。
+
+### 売却対価と引き受け手の資金調達（追加確認）
+
+- 岩崎電気：2026年4月23日取得完了。スタンレー電気の5月12日決算短信による取得対価は現金766.96億円（価格調整の可能性あり）。三井住友銀行・三菱UFJ銀行から700億円、2027年4月20日満期の一括返済借入を実行。
+- あゆみ製薬：2026年7月1日取得完了。8月13日決算資料による全株式取得対価447.75億円のうち現金180.04億円、新株267.70億円（丸め差あり）。BlackstoneのビークルはGNI株6,982,004株を受領。
+- KANAMEL：2026年4月24日取得完了。日テレHDが2025年4月に90億円、2026年に残り77.2%を393億円で取得することを公表。累計483億円を2026年単独の売却額とは扱わない。
+- パシフィックセンチュリープレイス丸の内：GICは2014年に取得（報道額約1,800億円）、2026年の売却報道額は約2,300億円。価格の差は賃料、為替、借入、費用を反映した投資利益ではない。
+
+出典は各案件の元データに更新済み。
 
 ## 要点
 
