@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "selection": "Initial candidate watchlist, not a verified list of active Japan investors; includes asset managers, pension and sovereign investors as well as PE sponsors. Consolidate subsidiaries and renamed entities when counting.",
+  "investors": [
+    {
+      "name": "Blackstone",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "KKR",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "Apollo Global Management",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "Carlyle",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "Bain Capital",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "Lone Star Funds",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "Cerberus Capital Management",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "Fortress Investment Group",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "Oaktree Capital Management",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "TPG",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "Starwood Capital Group",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "Warburg Pincus",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "Advent International",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "Ares Management",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "PIMCO",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "PGIM",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "Brookfield Asset Management",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "CPP Investments",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "OMERS",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "CDPQ / La Caisse",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "QuadReal",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "British Columbia Investment Management",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "GIC",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "Temasek",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "CapitaLand Investment",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "Mapletree",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "GLP",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "ESR",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "PAG",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "MBK Partners",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "Affinity Equity Partners",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "Weave Living",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "EQT",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "CVC Capital Partners",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "Permira",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "Cinven",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "Apax Partners",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "Partners Group",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "Aberdeen Investments",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "BNP Paribas Asset Management Alts",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "PGGM",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "Schroders Capital",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "AXA IM Alts / successor platform",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "Macquarie Asset Management",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "IFM Investors",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "ADIA",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "Mubadala",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "Qatar Investment Authority",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "Public Investment Fund",
+      "coverage_status": "not_yet_systematically_reviewed"
+    },
+    {
+      "name": "Kuwait Investment Authority",
+      "coverage_status": "not_yet_systematically_reviewed"
+    }
+  ]
+}
