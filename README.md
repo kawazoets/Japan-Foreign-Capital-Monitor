@@ -25,3 +25,6 @@ The seed is a non-exhaustive research sample; some amounts and statuses are prov
 
 ## Japanese
 世界の巨大ファンドはいま日本の何を買っているのか？ 2026年の案件を起点として、投資対象・買い手・取引規模・売却・取引状況を継続記録します。価格予想や個別銘柄の推奨は対象外です。
+
+## Automated discovery
+GitHub Actions runs at 23:17 UTC (08:17 Japan time / 07:17 Singapore time the following day), and can also be started manually from the Actions tab. [Discovery workflow](.github/workflows/discover.yml) rotates ten of the fifty watchlist entries each day and runs four broad English/Japanese news RSS searches. It stores headlines and links in `data/candidates.json` and coverage/failure logs in `data/runs/`. The RSS results are incomplete, may include irrelevant or duplicate leads, and are **not verified acquisition facts**. The automated script never modifies `data/deals.json`; a separate review against primary sources is required before promotion to the research register. No external API key is required. Scheduled workflows may be delayed or disabled after 60 days of repository inactivity. See [GitHub workflow documentation](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule).
