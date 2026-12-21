@@ -1,0 +1,90 @@
+{
+  "review_date": "2026-12-21",
+  "batch": 5,
+  "method": "Targeted searches and investor/target disclosures for Hong Kong-based or China-linked managers, and portfolio companies. Manager location, fund jurisdiction, financing source and direct transaction party are kept distinct. Domestic-funded deals and portfolio-company add-ons are not proof of new foreign equity.",
+  "new_record_ids": [
+    "CIRCLACE",
+    "DASH8",
+    "WEAVEBGO10",
+    "TRIVIUM3",
+    "MANAGEMENTBASE",
+    "TOLAB",
+    "WEAVEJAPAN108",
+    "WEAVERECAP14",
+    "TAUNS_TRUSTAR"
+  ],
+  "corrected_record_ids": [],
+  "new_funding_records": [],
+  "excluded_or_deferred": [
+    {
+      "target": "JPMC",
+      "investor": "Sunrise Capital V",
+      "status": "domestic_manager_context_only",
+      "reason": "Official release establishes investment on Oct 13, 2026. 2026 manager interview describes 75% management/25% CLSA stake structure. Insufficient evidence of directly attributable Hong Kong or mainland China funding for this specific deal; exclude from this batch.",
+      "sources": [
+        "https://www.sunrisecapital.co.jp/cms_mgcabwxu/wp-content/uploads/2026/10/8c6366f0d2c9ae32b0e7d6b6dd13a71c.pdf",
+        "https://career-incubation.co.jp/private_equity/interview/top/20260209_sunrisecapital/008994.html"
+      ]
+    },
+    {
+      "target": "Kyoto 14 hotels (1,063 keys)",
+      "investor": "Gaw Capital / GCP Hospitality; IHG",
+      "status": "management_contract",
+      "reason": "Hotel management/branding agreement, not verified acquisition of underlying properties or equity.",
+      "sources": [
+        "https://www.mingtiandi.com/real-estate/finance/gaw-unit-gcp-hospitality-teams-with-ihg-to-manage-14-kyoto-hotels/"
+      ]
+    },
+    {
+      "target": "Tokyu Plaza Ginza",
+      "investor": "Gaw Capital; Patience Capital Group",
+      "status": "outside_2026",
+      "reason": "Acquisition completed Feb 2025; not a 2026 transaction.",
+      "sources": [
+        "https://www.reuters.com/markets/asia/hong-kongs-gaw-capital-buys-iconic-tokyo-mall-over-1-billion-2025-02-07/"
+      ]
+    },
+    {
+      "target": "RAM Spreaders",
+      "investor": "Longreach",
+      "status": "out_of_scope",
+      "reason": "Singapore-headquartered acquisition; Japanese operations or clients do not make it a Japan asset acquisition.",
+      "sources": [
+        "https://www.longreachgroup.com/investment-solutions-going-private-management-partnership"
+      ]
+    },
+    {
+      "target": "Potential multi-year investment plan",
+      "investor": "PAG",
+      "status": "plan_only",
+      "reason": "Investment ambition is not actual asset acquisition or binding transaction-specific funding.",
+      "sources": [
+        "https://newsdig.tbs.co.jp/articles/withbloomberg/2633968?display=1"
+      ]
+    },
+    {
+      "target": "Japan-China Capital Partners",
+      "investor": "CIC; Nomura; Daiwa and other financial institutions",
+      "status": "watch_only",
+      "reason": "Official manager description confirms China-linked institutional relationship; no specific additional 2026 acquisition verified in this batch.",
+      "sources": [
+        "https://www.jcfund.co.jp/"
+      ]
+    },
+    {
+      "target": "Samty Holdings acquisition",
+      "investor": "Hillhouse",
+      "status": "outside_2026",
+      "reason": "Earlier buyout; 2026 multifamily additional portfolio already exists as SAMTY628.",
+      "sources": [
+        "https://www.jetro.go.jp/invest/investment_environment/ijre/report2025/ch2/sec5.html"
+      ]
+    }
+  ],
+  "coverage_gaps": [
+    "No newly verified direct deal attributable to a mainland China sovereign or institutional LP's specific contribution. This is a disclosure gap and not evidence of no inbound investment.",
+    "Transaction status and values distinguish acquisitions from recapitalisation, property valuation, and direct versus portfolio-company buyer. Hong Kong location alone does not establish Chinese capital.",
+    "Weave / KKR recapitalisation and TAUNS are divestments; Weave Japanese-capital acquisition is not confirmed new overseas equity."
+  ],
+  "notes": "No change to scheduled RSS discovery. Two portfolio-company add-ons marked adjacent_operator. 60 + 9 = 69 selected records; four fund-level records unchanged."
+}
