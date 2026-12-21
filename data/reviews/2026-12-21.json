@@ -1,0 +1,118 @@
+{
+  "review_date": "2026-12-21",
+  "candidate_snapshot_count": 168,
+  "method": "Headline screening followed by selective source verification; not every candidate independently verified. This review does not modify the automated RSS feed.",
+  "reviewed": [
+    {
+      "candidate_id": "eb473e4f97bc46f79345dcfa",
+      "title": "Meguro's Iconic Gajoen Tokyo Opens as LXR Hotels & Resorts, Beginning a New Chapter for a Storied Tokyo Original - Hospitality Net",
+      "status": "hold",
+      "reason": "Reopening, not proof of a 2026 acquisition."
+    },
+    {
+      "candidate_id": "d35a6f2e6b7825023f8e5b42",
+      "title": "DC Advisory advises Motherson on its ¥30bn acquisition of Japan Industrial Solutions’ stake in Akebono Brake Industry - DC Advisory",
+      "status": "excluded",
+      "reason": "Foreign operating-company buyer, not investment fund."
+    },
+    {
+      "candidate_id": "252a19ccef391a037eb0dc94",
+      "title": "KKR exits Four Points Flex by Sheraton portfolio across 11 Japanese cities - scanx.trade",
+      "status": "duplicate",
+      "reason": "KKRHOTEL; price not confirmed."
+    },
+    {
+      "candidate_id": "ebdcdebc9516f9ad050caab8",
+      "title": "Stephen Schwarzman's Blackstone Targets Japan's Tepco - Billionaires.Africa",
+      "status": "hold",
+      "reason": "Reported bid; no definitive acquisition verified."
+    },
+    {
+      "candidate_id": "5f0c6a1211d2b84b77e297cb",
+      "title": "【東電HD資本提携交渉】優勢に立つ外資ファンドが示した「驚きの譲歩案」とは？交渉の背後でうごめく総合商社、「黄金株」に潜む経済安保の盲点 - ダイヤモンド・オンライン",
+      "status": "hold",
+      "reason": "Reported negotiations; no definitive acquisition verified."
+    },
+    {
+      "candidate_id": "e7ac0c747d2ffb890cc1c29b",
+      "title": "恵比寿ガーデンプレイスは4770億円で外資へ、ココイチにも買収報道…円安放置で進む「外国のニッポン侵攻」 - ライブドアニュース",
+      "status": "registered",
+      "reason": "SAPPORORE and ICHIBANYA; primary sources separately verified."
+    },
+    {
+      "candidate_id": "b9f697f4d8164b6dec9567d9",
+      "title": "かどや製油、インテグラルに価格変更申し入れ 大株主の商社AP支持受け - 日本経済新聞",
+      "status": "excluded",
+      "reason": "Domestic fund bidder."
+    },
+    {
+      "candidate_id": "b493c4310474ec6050807ffd",
+      "title": "ブロードメディアへのTOB成立、投資ファンドNSSKが議決権90.55％を取得―AVI運用ファンドは全株売却し上場廃止へ - GameBusiness.jp",
+      "status": "hold",
+      "reason": "Domestic buyer; foreign minority seller not included in current acquisition dataset."
+    },
+    {
+      "candidate_id": "f8b41a7b57b933d5644b4da3",
+      "title": "欧州ファンド、TOB価格3750円に上げ＝期間は23日に延長―カカクコム争奪戦(時事通信) - Yahoo!ファイナンス",
+      "status": "duplicate",
+      "reason": "KAKAKU; ongoing tender offer."
+    },
+    {
+      "candidate_id": "ade80d317ced24b7463dd7e2",
+      "title": "小林製薬が株式非公開化を検討 ファンドが買収提案 - 山陽新聞",
+      "status": "hold",
+      "reason": "Nonbinding proposal; definitive agreement not verified."
+    },
+    {
+      "candidate_id": "f4c0cf7c89335eae16f32e24",
+      "title": "｢ココイチ｣壱番屋､食い止められなかった客離れ 米ファンドKKRの傘下入りで描く反転攻勢の青写真 - 東洋経済オンライン",
+      "status": "registered",
+      "reason": "ICHIBANYA; planned tender offer, not completed."
+    },
+    {
+      "candidate_id": "b20d8f4fa53e9c1a9175fa47",
+      "title": "かどや製油TOBで三菱商事、三井物産が対抗陣営に賛同－争奪戦本格化 - Bloomberg.com",
+      "status": "excluded",
+      "reason": "Domestic transaction."
+    },
+    {
+      "candidate_id": "5f1a736f3f085a99f52ed598",
+      "title": "カカクコム、LINEヤフー連合のTOB案を断念 EQT案3750円を推奨 - BigGo ファイナンス",
+      "status": "duplicate",
+      "reason": "KAKAKU; ongoing tender offer."
+    },
+    {
+      "candidate_id": "d131d785ed53d99529e92ce7",
+      "title": "曙ブレーキ、インド・マザーサンが買収へ 300億円でTOB - 日本経済新聞",
+      "status": "excluded",
+      "reason": "Foreign operating-company buyer, not fund."
+    },
+    {
+      "candidate_id": "d63cb8d1cade09413eca9514",
+      "title": "かどや製油のTOB価格、インテグラルが再度引き上げ 1株3045円に - 日本経済新聞",
+      "status": "excluded",
+      "reason": "Domestic fund bidder."
+    },
+    {
+      "candidate_id": "e99705b21fb5796b350434fb",
+      "title": "かどや製油のTOB、インテグラルが期間を24日まで延長 - 日本経済新聞",
+      "status": "excluded",
+      "reason": "Domestic fund bidder."
+    }
+  ],
+  "new_record_ids": [
+    "ICHIBANYA",
+    "SAPPORORE",
+    "BAUDROIE",
+    "INFORICH",
+    "CTT",
+    "SCHOTEL",
+    "JUNIPER"
+  ],
+  "corrected_record_ids": [
+    "OSAKADC",
+    "TAIYO",
+    "KKRHOTEL",
+    "MAMEZO"
+  ]
+}
