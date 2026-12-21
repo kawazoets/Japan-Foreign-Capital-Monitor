@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "snapshot_date": "2026-12-21",
+  "coverage": "Selected, public Japan-focused fund capital commitments and investment capacity. Separate from asset and company transactions. A commitment is not an asset acquisition, cash already disbursed, or an incremental net capital inflow. A fund size, investor commitment, investment capacity and project value must not be added together. Earlier vintage included only where 2026 deployment is evidenced.",
+  "records": [
+    {
+      "id": "OQCI",
+      "platform": "OQCI Fund LP",
+      "manager": "OQCI GP / ORIX services",
+      "investors": [
+        "ORIX",
+        "Qatar Investment Authority"
+      ],
+      "investor_regions": [
+        "Japan",
+        "Qatar"
+      ],
+      "sector": "Japan private equity",
+      "announced_date": "2025-11-11",
+      "status": "commitments_agreed; 2026 deployment confirmed",
+      "currency": "USD",
+      "fund_total_commitment": 2500000000,
+      "identified_investor_commitment": 1000000000,
+      "identified_investor": "QIA",
+      "commitment_basis": "40% of total (USD equivalent); ORIX 60%",
+      "investment_capacity": null,
+      "sources": [
+        "https://www.orix.co.jp/grp/en/newsrelease/251111_ORIXE.html",
+        "https://www.qia.qa/en/Newsroom/Pages/QIA-Commits-USD-1-billion-to-Japanese-Private-Equity-Platform-with-ORIX.aspx",
+        "https://www.orix.co.jp/grp/en/newsrelease/260521_ORIXE2.html",
+        "https://www.orix.co.jp/grp/en/newsrelease/pdf/261118_ORIXSE.pdf"
+      ],
+      "linked_deal_ids": [
+        "NII_OQCI",
+        "RECRUITEDU"
+      ],
+      "notes": "First acquisition completed by May 21, 2026; second agreed Nov 18, expected 2027. Header date on QIA page differs from release body; ORIX release independently confirms Nov 11 2025."
+    },
+    {
+      "id": "JDPV",
+      "platform": "Japan Logistics Development Partners V LP",
+      "manager": "Ares Management / Marq Logistics",
+      "investors": [
+        "CPP Investments",
+        "other global institutions"
+      ],
+      "investor_regions": [
+        "Canada",
+        "multiple"
+      ],
+      "sector": "logistics development",
+      "announced_date": "2026-09-01",
+      "status": "final_close",
+      "currency": "JPY",
+      "fund_total_commitment": 612000000000,
+      "identified_investor_commitment": 150000000000,
+      "identified_investor": "CPP Investments",
+      "commitment_basis": "Equity commitments inclusive of GP; CPP is cornerstone investor",
+      "investment_capacity": 1700000000000,
+      "projects_total_investment_value_committed": 450000000000,
+      "sources": [
+        "https://www.newswire.ca/news-releases/ares-closes-fifth-japan-logistics-real-estate-development-fund-at-y-612-billion-us-4-billion-hitting-hard-cap-834182806.html",
+        "https://www.reuters.com/world/asia-pacific/ares-raises-4-billion-japan-logistics-fund-units-largest-fundraise-2026-08-31/"
+      ],
+      "linked_deal_ids": [],
+      "notes": "JPY450bn is total investment value of committed projects, not fund cash paid; specific underlying properties not identified in release."
+    },
+    {
+      "id": "SC_CPP_HOTEL",
+      "platform": "SC Capital Partners Japan hospitality strategy",
+      "manager": "SC Capital Partners",
+      "investors": [
+        "CPP Investments",
+        "unnamed existing institutional investor"
+      ],
+      "investor_regions": [
+        "Canada",
+        "undisclosed"
+      ],
+      "sector": "hospitality",
+      "announced_date": "2026-01-21",
+      "status": "initial_commitment_announced",
+      "currency": "JPY",
+      "fund_total_commitment": 51700000000,
+      "identified_investor_commitment": 25400000000,
+      "identified_investor": "CPP Investments",
+      "commitment_basis": "Initial consortium commitment and CPP share, each up to stated amount",
+      "max_total_commitments": 112700000000,
+      "investment_capacity": null,
+      "sources": [
+        "https://www.sccpasia.com/wp-content/uploads/2026/01/SC-Capital-Partners-Secures-New-CPP-Investments-Commitment.pdf"
+      ],
+      "linked_deal_ids": [],
+      "notes": "Do not attribute SCHOTEL or other asset to this exact commitment without explicit source."
+    },
+    {
+      "id": "LLJMP",
+      "platform": "Lendlease Japan Modernisation Partnership",
+      "manager": "Lendlease",
+      "investors": [
+        "PGGM",
+        "Lendlease"
+      ],
+      "investor_regions": [
+        "Netherlands",
+        "Australia"
+      ],
+      "sector": "logistics and office modernisation",
+      "announced_date": "2026-07-17",
+      "status": "partnership_established",
+      "currency": "JPY",
+      "fund_total_commitment": null,
+      "identified_investor_commitment": null,
+      "investment_capacity": 120000000000,
+      "commitment_basis": "Maximum investment capacity; Lendlease minority co-investment 5%, not sufficient to infer amount of PGGM commitment",
+      "sources": [
+        "https://www.lendlease.com/media-centre/media-releases/lendlease-establishes-japan-modernisation-partnership-with-pggm/"
+      ],
+      "linked_deal_ids": [],
+      "notes": "Greater Tokyo/Osaka assets with upgrade and repositioning potential; no specific acquired property identified in release."
+    }
+  ]
+}
