@@ -1,0 +1,79 @@
+{
+  "date_jst": "2026-12-22",
+  "queries_attempted": 14,
+  "queries_succeeded": 14,
+  "new_candidates": 82,
+  "total_candidates": 250,
+  "selected_investors": [
+    "QuadReal",
+    "British Columbia Investment Management",
+    "GIC",
+    "Temasek",
+    "CapitaLand Investment",
+    "Mapletree",
+    "GLP",
+    "ESR",
+    "PAG",
+    "MBK Partners"
+  ],
+  "results": [
+    {
+      "query": "\"QuadReal\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 0
+    },
+    {
+      "query": "\"British Columbia Investment Management\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 0
+    },
+    {
+      "query": "\"GIC\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 13
+    },
+    {
+      "query": "\"Temasek\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 11
+    },
+    {
+      "query": "\"CapitaLand Investment\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 10
+    },
+    {
+      "query": "\"Mapletree\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 5
+    },
+    {
+      "query": "\"GLP\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 3
+    },
+    {
+      "query": "\"ESR\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 14
+    },
+    {
+      "query": "\"PAG\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 2
+    },
+    {
+      "query": "\"MBK Partners\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 9
+    },
+    {
+      "query": "Japan (\"private equity\" OR \"sovereign wealth fund\") (acquisition OR stake OR divestment) when:14d",
+      "result_count": 21
+    },
+    {
+      "query": "日本 (外資ファンド OR 海外投資ファンド) (買収 OR 出資 OR 売却) when:14d",
+      "result_count": 3
+    },
+    {
+      "query": "Japan (logistics OR hotel OR data center OR infrastructure) fund acquisition when:14d",
+      "result_count": 32
+    },
+    {
+      "query": "日本 (投資ファンド OR 外資) (TOB OR 非公開化 OR 事業買収) when:14d",
+      "result_count": 20
+    }
+  ],
+  "errors": [],
+  "status": "ok"
+}
