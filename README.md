@@ -5,7 +5,7 @@
 This public research register tracks Japanese corporate acquisitions, real estate, infrastructure, development and divestments by overseas financial sponsors and institutional investors. It is not a forecast or an investment recommendation.
 
 ## Data
-- [Deal register](data/deals.json) — December 21, 2026 snapshot: 76 selected transaction records, including acquisitions, strategic investments, development and divestments; not a count of completed overseas acquisitions.
+- [Deal register](data/deals.json) — December 22, 2026 snapshot: 77 selected transaction records, including acquisitions, strategic investments, development and divestments; not a count of completed overseas acquisitions.
 - [Detailed exit register](data/exits.json) and [Japanese exit report](reports/2026-12-21-exits-ja.md) — 22 selected 2026 exit transactions (15 previously registered, 7 additions), including acquisition histories, exit value definitions, subsequent buyer financing and uncertainty.
 - [Institutional fund capital commitments](data/funding_commitments.json) — four fund-level capital commitments and investment platforms; separate from underlying asset transactions.
 - [Review batch 2](data/reviews/2026-12-21.json) [review batch 3](data/reviews/2026-12-21-batch-03.json) [review batch 4](data/reviews/2026-12-21-batch-04.json) and [review batch 5](data/reviews/2026-12-21-batch-05.json) — source verification decisions and deferred leads.
@@ -15,6 +15,7 @@ This public research register tracks Japanese corporate acquisitions, real estat
 
 - [Japanese chapter 1 draft — sponsor-by-sponsor purchases and exits](reports/2026-12-21-chapter1-ja.md) — comparison of 13 groups with eight additional investment cases/groups, using the 76-record / 22-exit snapshot.
 - [Japanese chapter 2 draft — detailed divestments by sector](reports/2026-12-21-chapter2-ja.md) — 22 exit cases, with acquisition histories, exit structures, source links, and status qualifications.
+- [Japanese chapter 3 draft — acquisitions by sector](reports/2026-12-22-chapter3-ja.md) and [Acquisition-side register](data/acquisitions.json) — 54 selected acquisition/equity cases (including planned and reported cases), and 3 separately classified development/project cases. Updated Wacom, OMRON and Taiyo records; historical December 21 snapshots remain unchanged.
 - [GIC logistics / GLP historical supplement](reports/2026-12-21-gic-logistics-ja.md) — separate historical research; not included in the 2026 transaction counts.
 
 ## Coverage and methodology

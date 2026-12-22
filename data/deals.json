@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "country": "Japan",
-  "snapshot_date": "2026-12-21",
+  "snapshot_date": "2026-12-22",
   "coverage": "Selected public transactions, not exhaustive. Includes prior-year announcements with 2026 milestones, divestments, developments and adjacent operators (distinguished by transaction_type/scope). Null means not verified or undisclosed; not zero. Amount bases vary and must not be aggregated unadjusted. Fund-level commitments tracked separately.",
   "records": [
     {
@@ -72,10 +72,11 @@
       "sources": [
         "https://www.sekisuichemical.com/news/2026/1450718_42831.html",
         "https://www.jetro.go.jp/en/invest/investment_environment/ijre/report2026/ch2/sec5.html",
-        "https://tdnet-pdf.kabutan.jp/20261201/140120261201589287.pdf"
+        "https://tdnet-pdf.kabutan.jp/20261201/140120261201589287.pdf",
+        "https://www.sekisui.co.jp/news/2026/1450716_42699.html"
       ],
-      "notes": "KKR December 1 tender-offer filing identifies completed TOB and JPY 528.6bn total purchase price; supersedes earlier JETRO reported 490.7bn. Exact closing date not verified.",
-      "last_checked": "2026-12-21"
+      "notes": "KKR December 1 tender-offer filing identifies completed TOB and JPY 528.6bn total purchase price; supersedes earlier JETRO reported 490.7bn. Exact closing date not verified. Japanese co-investor name is 株式会社光和 (Kowa), as confirmed by Sekisui Chemical.",
+      "last_checked": "2026-12-22"
     },
     {
       "id": "FUJITEC",
@@ -377,17 +378,19 @@
       "seller": "OMRON",
       "transaction_type": "acquisition",
       "announced_date": "2026-03-30",
-      "completed_date": null,
-      "status": "agreed",
+      "completed_date": "2026-10-01",
+      "status": "completed",
       "amount": null,
       "currency": null,
       "amount_basis": null,
       "scope": "fund_or_institutional",
       "sources": [
-        "https://www.carlyle.com/media-room/news-release-archive/carlyle-announces-strategic-partnership-omron%E2%80%99s-device-module"
+        "https://www.carlyle.com/media-room/news-release-archive/carlyle-announces-strategic-partnership-omron%E2%80%99s-device-module",
+        "https://www.aratas.com/jp-ja/corporate/news/press-release/20261001",
+        "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261001/20260930543513.pdf"
       ],
-      "notes": "Seller OMRON.",
-      "last_checked": "2026-12-21"
+      "notes": "OMRON DMB business transferred to Aratas in July; transfer of all Aratas shares to Carlyle's SPC completed October 1, per OMRON disclosure. Price not confirmed.",
+      "last_checked": "2026-12-22"
     },
     {
       "id": "DENTSU",
@@ -1878,6 +1881,31 @@
       ],
       "notes": "Previous seller CapitaLand Ascott Trust announced JPY10.7bn sale in 2023, completed March 2024 per reports. AXE sale to CREAL reported JPY21bn July 31 2026; buyer loan JPY14.441bn from MUFG, variable rate, bullet January 31 2027; October disclosure planned partial early repayment on Dec 15 tied to sale of two hotels, actual repayment unverified. Nominal property price comparison, not AXE equity return. AXE renovated/repositioned under IHG Garner, reopening January 2025; two properties closed since 2020 per industry press.",
       "last_checked": "2026-12-21"
+    },
+    {
+      "id": "WACOM",
+      "name_ja": "ワコム",
+      "name_en": "Wacom",
+      "sector": "manufacturing",
+      "subsector": "pen_input_and_display_devices",
+      "buyer": "MBK Partners; management",
+      "buyer_region": "Asia (MBK Partners)",
+      "seller": null,
+      "transaction_type": "acquisition",
+      "announced_date": "2026-11-20",
+      "completed_date": null,
+      "status": "announced",
+      "amount": null,
+      "currency": null,
+      "amount_basis": null,
+      "scope": "fund_or_institutional",
+      "sources": [
+        "https://fs2.magicalir.net/tdnet/2026/6727/20261120584437.pdf",
+        "https://www.jpx.co.jp/listing/market-alerts/supervision/t13vrt000002q4tt-att/t13vrt000002q4v8.pdf",
+        "https://pc.watch.impress.co.jp/docs/news/2158842.html"
+      ],
+      "notes": "Proposed MBO by MP-2611 under MBK Partners, JPY1,030/share; targeted tender launch mid-February 2027 subject to prerequisites. No aggregate purchase amount recorded; not completed.",
+      "last_checked": "2026-12-22"
     }
   ]
 }
