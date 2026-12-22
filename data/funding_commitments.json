@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-21",
-  "coverage": "Selected, public Japan-focused fund capital commitments and investment capacity. Separate from asset and company transactions. A commitment is not an asset acquisition, cash already disbursed, or an incremental net capital inflow. A fund size, investor commitment, investment capacity and project value must not be added together. Earlier vintage included only where 2026 deployment is evidenced.",
+  "snapshot_date": "2026-12-22",
+  "coverage": "Selected public Japan-focused fund-level commitments, investment capacity, announced fund targets, and financing platforms. Historical comparison vintages explicitly marked. Domestic managers with mixed LPs are contextual, not measures of foreign capital. Commitment is not disbursed cash, purchase consideration, remaining dry powder or net inflow; do not aggregate unlike amount bases or overlapping fund-of-funds.",
   "records": [
     {
       "id": "OQCI",
@@ -28,13 +28,14 @@
         "https://www.orix.co.jp/grp/en/newsrelease/251111_ORIXE.html",
         "https://www.qia.qa/en/Newsroom/Pages/QIA-Commits-USD-1-billion-to-Japanese-Private-Equity-Platform-with-ORIX.aspx",
         "https://www.orix.co.jp/grp/en/newsrelease/260521_ORIXE2.html",
-        "https://www.orix.co.jp/grp/en/newsrelease/pdf/261118_ORIXSE.pdf"
+        "https://www.orix.co.jp/grp/en/newsrelease/pdf/261118_ORIXSE.pdf",
+        "https://www.stblaw.com/orix-closes-25-billion-japan-private-equity-fund-in-partnership-with-qia/"
       ],
       "linked_deal_ids": [
         "NII_OQCI",
         "RECRUITEDU"
       ],
-      "notes": "First acquisition completed by May 21, 2026; second agreed Nov 18, expected 2027. Header date on QIA page differs from release body; ORIX release independently confirms Nov 11 2025."
+      "notes": "First acquisition completed by May 21, 2026; second agreed Nov 18, expected 2027. Header date on QIA page differs from release body; ORIX release independently confirms Nov 11 2025. Counsel confirms closed in November 2025 with ORIX 60% / QIA 40%."
     },
     {
       "id": "JDPV",
@@ -59,11 +60,12 @@
       "investment_capacity": 1700000000000,
       "projects_total_investment_value_committed": 450000000000,
       "sources": [
+        "https://ir.ares.com/news/ares-closes-fifth-japan-logistics-real-estate-development-fund-at-yen612-billion-usdollar4-billion-hitting/1c1d8db9-0f41-4e54-8c6f-3351b935a810",
         "https://www.newswire.ca/news-releases/ares-closes-fifth-japan-logistics-real-estate-development-fund-at-y-612-billion-us-4-billion-hitting-hard-cap-834182806.html",
         "https://www.reuters.com/world/asia-pacific/ares-raises-4-billion-japan-logistics-fund-units-largest-fundraise-2026-08-31/"
       ],
       "linked_deal_ids": [],
-      "notes": "JPY450bn is total investment value of committed projects, not fund cash paid; specific underlying properties not identified in release."
+      "notes": "JPY450bn is total investment value of committed projects, not fund cash paid; specific underlying properties not identified in release. US release dated August 31, Japan reporting September 1. Prior JDP IV (2021) JPY412bn; +48.5%. CPP JPY150bn is included in total."
     },
     {
       "id": "SC_CPP_HOTEL",
@@ -117,7 +119,198 @@
         "https://www.lendlease.com/media-centre/media-releases/lendlease-establishes-japan-modernisation-partnership-with-pggm/"
       ],
       "linked_deal_ids": [],
-      "notes": "Greater Tokyo/Osaka assets with upgrade and repositioning potential; no specific acquired property identified in release."
+      "notes": "Greater Tokyo/Osaka assets with upgrade and repositioning potential; no specific acquired property identified in release. PGGM investing for its client PFZW, not necessarily own equity. Capacity is not equity commitment."
+    },
+    {
+      "id": "NBJPEO",
+      "platform": "NB Japan Private Equity Opportunities Fund",
+      "manager": "Neuberger",
+      "investors": [
+        "domestic and international institutions",
+        "family offices",
+        "private wealth"
+      ],
+      "investor_regions": [
+        "multiple"
+      ],
+      "sector": "Japan private equity funds and direct co-investments",
+      "announced_date": "2026-09-17",
+      "status": "final_close",
+      "currency": "USD",
+      "fund_total_commitment": 460000000,
+      "identified_investor_commitment": null,
+      "identified_investor": null,
+      "commitment_basis": "Approximate USD commitments; official JPY equivalent 70.4bn; original target USD300m",
+      "investment_capacity": null,
+      "sources": [
+        "https://www.nb.com/who-we-are/newsroom/neuberger-japan-private-equity-opportunities-fund-finalclose"
+      ],
+      "linked_deal_ids": [],
+      "notes": "First Japan-focused PE product; previously committed more than JPY110bn via primary, co-investments and secondaries. LP national split not disclosed; fund-of-funds may overlap underlying funds."
+    },
+    {
+      "id": "BAINJAPANMID",
+      "platform": "Bain Japan mid-cap buyout fund (reported)",
+      "manager": "Bain Capital",
+      "investors": [],
+      "investor_regions": [],
+      "sector": "Japan mid-market buyouts",
+      "announced_date": "2026-03-10",
+      "status": "reported_raised_not_officially_confirmed",
+      "currency": "USD",
+      "fund_total_commitment": null,
+      "reported_raised_amount": 2000000000,
+      "identified_investor_commitment": null,
+      "identified_investor": null,
+      "commitment_basis": "Reuters citing unnamed sources; separate from Asia Fund VI",
+      "investment_capacity": null,
+      "sources": [
+        "https://www.reuters.com/world/asia-pacific/bain-capital-nears-final-close-record-105-billion-asia-fund-sources-say-2026-03-10/"
+      ],
+      "linked_deal_ids": [],
+      "notes": "No official close or exact legal vehicle name verified; do not treat as secured commitment."
+    },
+    {
+      "id": "SAMTYMF",
+      "platform": "Samty Multifamily Asset Fund",
+      "manager": "Samty / Hillhouse Rava Partners",
+      "investors": [
+        "unnamed sovereign wealth fund",
+        "Samty / Hillhouse support"
+      ],
+      "investor_regions": [
+        "undisclosed",
+        "multiple"
+      ],
+      "sector": "Japan multifamily",
+      "announced_date": "2026-04-30",
+      "status": "second_closing_announced",
+      "currency": "USD",
+      "fund_total_commitment": null,
+      "reported_fund_size": 500000000,
+      "identified_investor_commitment": null,
+      "identified_investor": "Undisclosed sovereign wealth fund",
+      "commitment_basis": "Official approximate aggregate fund size; equity vs gross asset basis not specified",
+      "investment_capacity": null,
+      "sources": [
+        "https://www.nse.or.jp/listing/search/files/140120260430514916.pdf"
+      ],
+      "linked_deal_ids": [
+        "SAMTY628"
+      ],
+      "notes": "Launched December 22 2025; initial assets USD200m allocation; USD140m additional portfolio April 2026. No identified sovereign amount. No aggregation with asset deals."
+    },
+    {
+      "id": "JDCI",
+      "platform": "Japan DC Partners I LP",
+      "manager": "Ares / Ada Infrastructure",
+      "investors": [
+        "CPP Investments",
+        "GLP Pte Ltd",
+        "other institutions"
+      ],
+      "investor_regions": [
+        "Canada",
+        "Singapore",
+        "multiple"
+      ],
+      "sector": "Japan data center development",
+      "announced_date": "2025-06-11",
+      "status": "final_close_historical_comparison",
+      "currency": "JPY",
+      "fund_total_commitment": 350000000000,
+      "identified_investor_commitment": 193000000000,
+      "identified_investor": "CPP Investments",
+      "commitment_basis": "Approximate equity commitments; historical 2025 vintage",
+      "investment_capacity": null,
+      "sources": [
+        "https://ir.ares.com/news/ares-management-closes-inaugural-usdollar24-billion-data-center-development-fund-in-japan/85038cd3-7064-4168-8f1d-36aff20d1030"
+      ],
+      "linked_deal_ids": [],
+      "notes": "Three Greater Tokyo campuses projected approximately 240MW IT load; no 2026 cash draw inferred."
+    },
+    {
+      "id": "VERTEXJAPAN1",
+      "platform": "Vertex Ventures Japan Fund I",
+      "manager": "Vertex Ventures Japan",
+      "investors": [
+        "Vertex Master Fund (SG) III LP",
+        "Japanese LPs"
+      ],
+      "investor_regions": [
+        "Singapore",
+        "Japan"
+      ],
+      "sector": "Japan venture capital",
+      "announced_date": "2025-03-21",
+      "status": "first_close; 2026 deployment evidenced",
+      "currency": "JPY",
+      "fund_total_commitment": null,
+      "target_fund_size": 10000000000,
+      "identified_investor_commitment": null,
+      "identified_investor": "Vertex Master Fund (SG) III LP (Vertex Holdings / Temasek)",
+      "commitment_basis": "Target only; actual first/final close not verified",
+      "investment_capacity": null,
+      "sources": [
+        "https://vertexventures.jp/news/vertex-ventures-japan",
+        "https://vertexventures.jp/en/news/vertex-ventures-japan-announces-first-closing-and-strengthens-leadership-team",
+        "https://vertexventures.jp/en/news/gaianixx-series-c",
+        "https://vertexventures.jp/en/news/heartbeats-investment"
+      ],
+      "linked_deal_ids": [
+        "GAIANIXX",
+        "HEARTBEATS"
+      ],
+      "notes": "Temasek indirect anchor investor; individual amount undisclosed."
+    },
+    {
+      "id": "APVIII",
+      "platform": "Advantage Partners Fund VIII series",
+      "manager": "Advantage Partners (Japan)",
+      "investors": [
+        "domestic and international institutions"
+      ],
+      "investor_regions": [
+        "Japan",
+        "multiple"
+      ],
+      "sector": "Japan buyouts",
+      "announced_date": "2026-06-04",
+      "status": "final_close_domestic_manager_comparator",
+      "currency": "JPY",
+      "fund_total_commitment": 300000000000,
+      "identified_investor_commitment": null,
+      "identified_investor": null,
+      "commitment_basis": "Official total domestic and international LP commitments; final close May 29",
+      "investment_capacity": null,
+      "sources": [
+        "https://www.advantagepartners.com/en/news/202606042-2/",
+        "https://www.advantagepartners.com/en/company/fund/"
+      ],
+      "linked_deal_ids": [],
+      "notes": "Fund VII JPY130bn (2023); foreign LP contribution not identified. Domestic manager comparator, not foreign fund total."
+    },
+    {
+      "id": "NB_SMBC_DEBT",
+      "platform": "Japan Private Debt JV (planned)",
+      "manager": "Neuberger Berman Japan and SMBC",
+      "investors": [],
+      "investor_regions": [],
+      "sector": "Japanese LBO senior debt",
+      "announced_date": "2026-04-27",
+      "status": "joint_venture_agreement_announced",
+      "currency": null,
+      "fund_total_commitment": null,
+      "identified_investor_commitment": null,
+      "identified_investor": null,
+      "commitment_basis": "No disclosed fundraising amount or close",
+      "investment_capacity": null,
+      "sources": [
+        "https://www.smbc.co.jp/news/pdf/j20260427_01.pdf",
+        "https://www.nb.com/who-we-are/newsroom/neuberger-establishes-domestic-joint-venture-with-sumitomo-mitsui-banking-corporation"
+      ],
+      "linked_deal_ids": [],
+      "notes": "Planned Japan-focused private debt GP; SMBC sources loans, manager provides private markets expertise. No completed fund raise inferred."
     }
   ]
 }

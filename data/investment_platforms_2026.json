@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "snapshot_date": "2026-12-22",
+  "coverage": "Asia-regional funds, Japan office expansions and reported future investment projects, separate from Japan-dedicated capital commitments and completed asset acquisitions. No Japanese allocation inferred from regional fund size; never treat proposed projects as signed commitments.",
+  "regional_funds": [
+    {
+      "id": "BPEAIX",
+      "manager": "EQT",
+      "fund": "BPEA Private Equity Fund IX",
+      "date": "2026-04-20",
+      "currency": "USD",
+      "total_commitment": 15600000000,
+      "fee_generating_aum": 14900000000,
+      "japan_allocation": null,
+      "status": "final_close",
+      "sources": [
+        "https://eqtgroup.com/news/eqt-raises-asia-pacifics-largest-private-equity-fund-closing-bpea-ix-at-usd-156-billion-in-total-commitments-2026-04-20"
+      ]
+    },
+    {
+      "id": "BAINASIAVI",
+      "manager": "Bain Capital",
+      "fund": "Asia Fund VI",
+      "date": "2026-05-17",
+      "currency": "USD",
+      "total_commitment": 10500000000,
+      "external_commitment": 9100000000,
+      "japan_allocation": null,
+      "status": "final_close",
+      "sources": [
+        "https://www.baincapital.com/news/bain-capital-announces-final-close-asia-fund-vi-raising-105-billion-total-capital"
+      ]
+    }
+  ],
+  "market_context": [
+    {
+      "period": 2025,
+      "apac_fundraising_usd": 58000000000,
+      "apac_yoy_percent": -37,
+      "japan_focused_fundraising_usd": 15000000000,
+      "japan_yoy_percent": 12,
+      "source": "https://www.bain.cn/pdfs/202603240941385090.pdf",
+      "notes": "Bain & Company Asia-Pacific Private Equity Report 2026; 2025 fundraising, not 2026 or deployed capital. Covers domestic/foreign funds as defined by report."
+    },
+    {
+      "period": "2026 through September",
+      "pe_deal_value_usd": 32900000000,
+      "pe_deal_count": 261,
+      "yoy_deal_value_percent": 7.8,
+      "source": "https://pitchbook.com/news/reports/2026-japan-private-capital-breakdown",
+      "notes": "PitchBook PE deal value; separate from fundraising and not exclusively overseas."
+    }
+  ],
+  "operational_expansion": [
+    {
+      "id": "WARBURG",
+      "manager": "Warburg Pincus",
+      "date": "2025-11-06",
+      "status": "Tokyo office opened; prior-year comparison",
+      "description": "Tokyo office following Japan private equity and real estate activities",
+      "sources": [
+        "https://warburgpincus.com/2025/11/06/warburg-pincus-opens-tokyo-office/"
+      ]
+    },
+    {
+      "id": "TPG",
+      "manager": "TPG",
+      "date": "2026-04-23",
+      "status": "new Tokyo office opening reported",
+      "description": "Consolidates private equity, real estate and secondaries teams; no fund amount disclosed",
+      "sources": [
+        "https://www.mingtiandi.com/real-estate/finance/tpg-opens-tokyo-office-as-fund-managers-deepen-japan-push/"
+      ]
+    },
+    {
+      "id": "AURELIUS",
+      "manager": "AURELIUS",
+      "date": "2026-06-01",
+      "status": "Tokyo permanent presence announced",
+      "description": "International carve-outs from Japanese corporates; acquired assets may be outside Japan",
+      "sources": [
+        "https://www.aurelius-group.com/aurelius-establishes-tenth-office-in-tokyo"
+      ]
+    },
+    {
+      "id": "ADVENT",
+      "manager": "Advent",
+      "date": "2026-06-25",
+      "status": "recent Tokyo office and first Japan transaction agreement confirmed",
+      "description": "Japan Wellbeing agreed; opening date not specified by cited release",
+      "sources": [
+        "https://www.adventinternational.com/news/advent-announces-first-japan-investment-with-acquisition-of-japan-wellbeing-corp/"
+      ]
+    },
+    {
+      "id": "KPS",
+      "manager": "KPS Capital Partners",
+      "date": "2026-06-30",
+      "status": "Asia platform launched; Tokyo office planned 2027",
+      "description": "Manufacturing and industrial investment regionally; allocation not disclosed",
+      "sources": [
+        "https://kpsfund.com/news/kps-capital-partners-launches-kps-asia-expanding-global-industrial-investment-platform/"
+      ]
+    },
+    {
+      "id": "APOLLO",
+      "manager": "Apollo",
+      "date": "2026-11-02",
+      "status": "business transfer completed",
+      "description": "Japan incorporated entity takes over Type II FIB and investment advisory/agency operations from Hong Kong entity's Japan branch; local operating base not first office",
+      "sources": [
+        "https://www.apollo.com/content/dam/apolloaem/japan/notification-of-business-transfer-20261102.pdf"
+      ]
+    }
+  ],
+  "future_projects": [
+    {
+      "id": "MUBADALA_AKITA",
+      "investor": "Mubadala-led potential investment (reported)",
+      "country": "Japan",
+      "region": "Akita",
+      "date": "2026-08-06",
+      "last_checked": "2026-12-22",
+      "status": "reported_consideration_only",
+      "currency": "JPY",
+      "reported_potential_investment_max": 1000000000000,
+      "confirmed_commitment": null,
+      "notes": "Bloomberg reporting on UAE/possible consortium; figure not confirmed Mubadala standalone contribution. Dec 16 local report still calls it consideration. Not counted in Japan fund amounts or completed deals.",
+      "sources": [
+        "https://newsdig.tbs.co.jp/articles/withbloomberg/2857599?display=1",
+        "https://www.fnn.jp/articles/-/1173058"
+      ]
+    }
+  ]
+}
