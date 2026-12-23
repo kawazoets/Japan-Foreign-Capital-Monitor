@@ -1,0 +1,79 @@
+{
+  "date_jst": "2026-12-23",
+  "queries_attempted": 14,
+  "queries_succeeded": 14,
+  "new_candidates": 50,
+  "total_candidates": 300,
+  "selected_investors": [
+    "Affinity Equity Partners",
+    "Weave Living",
+    "EQT",
+    "CVC Capital Partners",
+    "Permira",
+    "Cinven",
+    "Apax Partners",
+    "Partners Group",
+    "Aberdeen Investments",
+    "BNP Paribas Asset Management Alts"
+  ],
+  "results": [
+    {
+      "query": "\"Affinity Equity Partners\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 2
+    },
+    {
+      "query": "\"Weave Living\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 1
+    },
+    {
+      "query": "\"EQT\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 12
+    },
+    {
+      "query": "\"CVC Capital Partners\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 5
+    },
+    {
+      "query": "\"Permira\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 1
+    },
+    {
+      "query": "\"Cinven\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 0
+    },
+    {
+      "query": "\"Apax Partners\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 0
+    },
+    {
+      "query": "\"Partners Group\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 12
+    },
+    {
+      "query": "\"Aberdeen Investments\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 5
+    },
+    {
+      "query": "\"BNP Paribas Asset Management Alts\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 3
+    },
+    {
+      "query": "Japan (\"private equity\" OR \"sovereign wealth fund\") (acquisition OR stake OR divestment) when:14d",
+      "result_count": 20
+    },
+    {
+      "query": "日本 (外資ファンド OR 海外投資ファンド) (買収 OR 出資 OR 売却) when:14d",
+      "result_count": 3
+    },
+    {
+      "query": "Japan (logistics OR hotel OR data center OR infrastructure) fund acquisition when:14d",
+      "result_count": 38
+    },
+    {
+      "query": "日本 (投資ファンド OR 外資) (TOB OR 非公開化 OR 事業買収) when:14d",
+      "result_count": 23
+    }
+  ],
+  "errors": [],
+  "status": "ok"
+}
