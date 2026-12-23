@@ -17,6 +17,7 @@ This public research register tracks Japanese corporate acquisitions, real estat
 - [Japanese chapter 2 draft — detailed divestments by sector](reports/2026-12-21-chapter2-ja.md) — 22 exit cases, with acquisition histories, exit structures, source links, and status qualifications.
 - [Japanese chapter 3 draft — acquisitions by sector](reports/2026-12-22-chapter3-ja.md) and [Acquisition-side register](data/acquisitions.json) — 54 selected acquisition/equity cases (including planned and reported cases), and 3 separately classified development/project cases. Updated Wacom, OMRON and Taiyo records; historical December 21 snapshots remain unchanged.
 - [Japanese chapter 4 — Japan-focused fundraising and investment platforms](reports/2026-12-22-chapter4-ja.md) and [regional funds, office expansions and proposed projects](data/investment_platforms_2026.json) — public fund-level information; distinguish actual commitments from targets, capacity and reported plans.
+- [Japanese chapter 5 — Japan as an investment sourcing and exit market](reports/2026-12-23-chapter5-ja.md) — concluding interpretation of the verified case studies.
 - [GIC logistics / GLP historical supplement](reports/2026-12-21-gic-logistics-ja.md) — separate historical research; not included in the 2026 transaction counts.
 
 ## Coverage and methodology
