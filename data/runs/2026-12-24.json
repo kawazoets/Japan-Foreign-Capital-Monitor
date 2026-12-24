@@ -1,0 +1,79 @@
+{
+  "date_jst": "2026-12-24",
+  "queries_attempted": 14,
+  "queries_succeeded": 14,
+  "new_candidates": 84,
+  "total_candidates": 384,
+  "selected_investors": [
+    "PGGM",
+    "Schroders Capital",
+    "AXA IM Alts / successor platform",
+    "Macquarie Asset Management",
+    "IFM Investors",
+    "ADIA",
+    "Mubadala",
+    "Qatar Investment Authority",
+    "Public Investment Fund",
+    "Kuwait Investment Authority"
+  ],
+  "results": [
+    {
+      "query": "\"PGGM\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 2
+    },
+    {
+      "query": "\"Schroders Capital\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 4
+    },
+    {
+      "query": "\"AXA IM Alts / successor platform\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 0
+    },
+    {
+      "query": "\"Macquarie Asset Management\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 9
+    },
+    {
+      "query": "\"IFM Investors\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 10
+    },
+    {
+      "query": "\"ADIA\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 4
+    },
+    {
+      "query": "\"Mubadala\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 9
+    },
+    {
+      "query": "\"Qatar Investment Authority\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 7
+    },
+    {
+      "query": "\"Public Investment Fund\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 25
+    },
+    {
+      "query": "\"Kuwait Investment Authority\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 2
+    },
+    {
+      "query": "Japan (\"private equity\" OR \"sovereign wealth fund\") (acquisition OR stake OR divestment) when:14d",
+      "result_count": 18
+    },
+    {
+      "query": "日本 (外資ファンド OR 海外投資ファンド) (買収 OR 出資 OR 売却) when:14d",
+      "result_count": 3
+    },
+    {
+      "query": "Japan (logistics OR hotel OR data center OR infrastructure) fund acquisition when:14d",
+      "result_count": 39
+    },
+    {
+      "query": "日本 (投資ファンド OR 外資) (TOB OR 非公開化 OR 事業買収) when:14d",
+      "result_count": 25
+    }
+  ],
+  "errors": [],
+  "status": "ok"
+}
