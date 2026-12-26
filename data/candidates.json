@@ -5001,6 +5001,436 @@
       "query": "日本 (投資ファンド OR 外資) (TOB OR 非公開化 OR 事業買収) when:14d",
       "first_seen": "2026-12-25",
       "status": "unverified"
+    },
+    {
+      "id": "6fcd98c9cf8dd3c00c4905d3",
+      "title": "Japan residents sue GLP to halt data centre project, first suit against developer - Classic Rock 103.5 WIMZ",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPalJSQXBXdEFzOTFfZnR6dXVKY1BnWWhoRXdHbEhVNk0tQms5MmFKSUF6TzVFLVlraEdwQ0drOVI3dGp4Z1o4bUMwS052VFNsQmJheTg2dGszVEhFb2l1ODJuXzBxX1dwb3poRjB2ME1zQmhYbkZmX05nRnBQbm92MGtHTGUtdHhER2xXX1AyU01YRlhfb0hyc3dHeUMzRXlGWjNobk84MnpqUGZrZ2c?oc=5",
+      "publisher": "Classic Rock 103.5 WIMZ",
+      "published": "Fri, 25 Dec 2026 13:00:22 GMT",
+      "query": "\"Ares Management\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "d807747c7e3d5789b291f592",
+      "title": "Tokyo residents sue GLP to halt eight data centers in reported Japan first - Cryptopolitan",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9obnpSNE5QRDdLNjhQNWJaekFmSTBJbzhXMjR2OXlpQjQzN0tTR0NtM0lBR1VQRXhMZ2hVc0RiVHNCZXFzZHVwYkt1eERteDQ4VVZiZUp1SmtUVUpzUTF0aUNJVDZiVi1PVXZ2cjEwMlFmSGo5eVpJVG9KeVJoZw?oc=5",
+      "publisher": "Cryptopolitan",
+      "published": "Fri, 25 Dec 2026 23:04:04 GMT",
+      "query": "\"Ares Management\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "91f31b4eff54abc35f559540",
+      "title": "Tokyo residents sue GLP to stop construction of data centre and logistics complex - Tekedia",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaW9NeldNQ0FNX0ZhOFVjT1hwYThJMTFSRndycWZ2TGdaTy1iZTNCWU1paGdNR0Y4N1NOQTNXX0JuUlVJbUNaeXF6THVzaFVqbEZ6bDZLREdVLWdXd3AtQnUxYTJKd3ZPdXc3aXJlaG83Q3ZVSVhoNDNFbHdYNklLNXZZQ1d1NDFqa2l0bTNNSlJWNWU0WUNTeGRDb2JmS2JqdTgyd1l0WkI3QQ?oc=5",
+      "publisher": "Tekedia",
+      "published": "Fri, 25 Dec 2026 14:17:46 GMT",
+      "query": "\"Ares Management\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "c59970735b8785ebee2280e2",
+      "title": "PIMCO Advantage Global Government Bond UCITS ETF - extraETF",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KUkVYZ0lQVWZDdkplYlJpQ3BlSFJIN0JKbVliOC1yTEtGMjZPaFFHUlo4NXFqZnJNbk9YRkZtTnNIenNTWFZWZENOT1Y3NlVUb3JCNVZvVjNqd3pH?oc=5",
+      "publisher": "extraETF",
+      "published": "Tue, 22 Dec 2026 08:00:00 GMT",
+      "query": "\"PIMCO\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "92e62400425f5d46bbd3e43f",
+      "title": "Japanese Insurer Commits 231 Million Dollars to New Allianz Reinsurance Sidecar in Bermuda - ইন্স্যুরেন্স নিউজ বিডি",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43TjhzR1p5aDI1a2RsVWZDTGpNUzF0VVMzOUZnUVRVaEdLT1haQjV6TjA4VWVTN3FJSzBWY2E2cEYzSEhWWXNEMkItaVBjYmxwVEJkenhNbWNjZ3l1NFE?oc=5",
+      "publisher": "ইন্স্যুরেন্স নিউজ বিডি",
+      "published": "Sun, 13 Dec 2026 08:00:00 GMT",
+      "query": "\"PIMCO\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "50752743379214a78457c688",
+      "title": "Global funds favor Japan stocks as 2027 playbooks move beyond AI - The Japan Times",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWGcxREc2ZTJqdl9oQnBqWGVXeXNSN1lBRnlUZ0I0ZFVkVTUtUjYtNk9kYUlBbFJWQWNiVWs3SWZYdEdIeHd2aVczeTRBT0NpWTBtWEROeWhvZ19WQlZIeFgyblYtME9vWENVMzZFUXpmLWYwTm13R0xrN2VpWVZpRG5DMW9HRFhCS19PMWxKNFNUT2M?oc=5",
+      "publisher": "The Japan Times",
+      "published": "Thu, 17 Dec 2026 02:05:00 GMT",
+      "query": "\"PGIM\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "1d72edf37ac5d0d93430d389",
+      "title": "PGIM: And Now for Something Completely Different, A Normal Cycle - Fund Selector Asia",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSVFFUjB2U0NkVmRIYWlrY3dPTmtkWVd1Yk9KRWRUcEJtTU5QSmota0cxSWVPcGZwYkJWeXdWSDQ2RW5NZ0kyM015blN3c3hiUGdHbEFwdnRmMG5xY1ZIUjRlVFVBV01JZG8xRTdVbkZvRHR4WFN6azdhOGkyeGxQd1dfWG9iYlJDTVFIdFdnY20?oc=5",
+      "publisher": "Fund Selector Asia",
+      "published": "Mon, 14 Dec 2026 00:11:04 GMT",
+      "query": "\"PGIM\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "81ebd838fc91cd272ce062d4",
+      "title": "PGIM Global Total Return Fund Q3 2026 Commentary (PZTRX) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY2Fud0E4WFl1MEVqZUFoMHl1WGtodEEwcjhleV9BQ054d2E1Z1ZiM19fVnE5TkJrdnMyb0hWNlNYTXl2ekpRSmhCWk5jazd2X1JBbjY1dzNIdlFwdi0tY0pnaVNCa3ZKbGt4V1JoRlNXTnoyQVRJNEU2ZGpXRURadXJqdWIzQ3Z1U3F2Y3Zram1vNEU?oc=5",
+      "publisher": "Seeking Alpha",
+      "published": "Mon, 14 Dec 2026 07:50:00 GMT",
+      "query": "\"PGIM\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "f40547825cec2614793eec3d",
+      "title": "Prudential Financial (PRU) Stock Price, News & Analysis - StockTitan",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wLWw0NG1MX2otYkhjSlBzeTZmRkZBYnJBY1MyTzA0allvdi1uSmYxc3JENmRCX3M1Sk9LZllZRk5Ec3pxdXd5aWlsY3Zxc2wydkE?oc=5",
+      "publisher": "StockTitan",
+      "published": "Mon, 21 Dec 2026 21:51:00 GMT",
+      "query": "\"PGIM\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "26f2abc1d4c24272ca8bb2e6",
+      "title": "PGIM Short Duration Multi-Sector Bond Fund Q3 2026 Commentary (SDMZX) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdXQ1cHFEZXRBMHBaeHctb2Nxckw4bkxFZnFVbTdIN2dlR0hjeFl6MURtbm82c3BQbi1NbnFJZG5nNWl3RUI3b1ZsRmxjZ283RGVtNm9kSk5VbkVBeHFWQ1d4WmVnRkUzbUlZVDdVRlNMbVZrZWgzcHFEV05wSERGNHZMbXBLRWlDMFlfSld5Z3BZbWsxWUhCNnhPVU9jTTRFc2NGMg?oc=5",
+      "publisher": "Seeking Alpha",
+      "published": "Wed, 16 Dec 2026 04:15:00 GMT",
+      "query": "\"PGIM\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "10d29a8e5ffb74167b7d8ee3",
+      "title": "Brookfield Asset Management Case Could See Sixth Circuit Revival - Bloomberg Law News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaVBMNnQ4ZmFEb0lxNXZ4VWR4MElEYUFScTFCWkFfWHVaMWxJX2hzUFBTR2ZIaTNtenJpTndyNm9wVldPY2hjcmtObWxMbGZNeFo3QVpxWUxjNExvMU9SR1luOXdoZEdoaGtEazZiNHp2N25Ib1RVdDBxT0wwcDljU1BVVnl0bXBGZC1qVE4zUV9fOHZNcENyWmFJRS1TTVdqVXRPOE1uODRPbmxsdGM1MUZn?oc=5",
+      "publisher": "Bloomberg Law News",
+      "published": "Tue, 15 Dec 2026 17:47:00 GMT",
+      "query": "\"Brookfield Asset Management\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "8e5de47fc5e74f1f24607210",
+      "title": "Brookfield sells stake in Google-linked hydropower plants valued at $3.4 billion - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUXNsamowMkI0dUhEMHAyRVRvNFhhblhmTmRBNXgydWticW8wbFJsZjY5VjJ2Y1dfVlc2R2tkRVRFUTZQTXNBVUN1aXZvVnc5QzNJS1oteVA5NnJlNVAzMzdqelE5U0JPZTllemZHZjIxMXdvUlA5VFM3NVFLY0hkQVQyWXYxWUcwUjE5Q0ZlZkpHVnhwSEdDNGg1VGQ0dExvaEMySzZoVTd2OFJ5THc3WmwtT090eDhuY19ac2VsOWc5cU0?oc=5",
+      "publisher": "Reuters",
+      "published": "Tue, 22 Dec 2026 23:00:51 GMT",
+      "query": "\"Brookfield Asset Management\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "5acc1555917b3f14d2fcb430",
+      "title": "Brookfield Asset Management (BAM) Sells 65% of Hydro Portfolio Valued at $3.4B - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVHhNNFFmaExaWXVNOXZXV1BvdWpNUzBtV2pqczhublZvNTBudHBUYWpCT2hCSkVJT3dKd1BfVnRnS1VHcXozWnN1OW1ZdHhIU2pWeTlNMGdaVWlSVmh6LWZWeDJXYVF4MUJtbEVjaG93THdiVDVHcmJDZUJwd3Q1Um1aOXpPYjN4Qk1ObTlaYnh0TEFqMW1xQkY3Uk9xN2twRFhvV0F6ak9vQnh3ZUdNX1l0ZEhxTEU2LUdOUFFFS3lFUVh3ODlFSm45VzlTMW9GYWc?oc=5",
+      "publisher": "TradingView",
+      "published": "Tue, 22 Dec 2026 22:00:00 GMT",
+      "query": "\"Brookfield Asset Management\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "666ff415aebd72190d580226",
+      "title": "The Blackstone Group L.P. (BX) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mMlkwVlR2YkxJRWlQenNiRXFTczMyc29wXzl1aGI5OEJBaGd2alA1b3lqd09KZmZJdXRnTlBsNEppQl85ZTVUQXlmRllhUGM?oc=5",
+      "publisher": "Yahoo Finance UK",
+      "published": "Thu, 24 Dec 2026 23:45:16 GMT",
+      "query": "\"Brookfield Asset Management\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "78f27090e46edb58f9bf8deb",
+      "title": "Brookfield sells 65% of its Pennsylvania hydro plants at a $3.4B value - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdGMzblVHcXMwenZFR3FvRDJsZ2JzUDY3VHNLTXlnYzJRak9EX3BnbVExMUpmTURLRjhESm9OYkUxMUk3eW1PSHVJV0RDTGM0WWpKY09LNGVDY1lKRGNEdGtEcnp4Tk9CcWdLaC1lWE5GbDBXYlNCR0FGcDFWZVc0cXpzT3FFVjhPdEJXQWFrLWc1Zw?oc=5",
+      "publisher": "MLQ.ai",
+      "published": "Tue, 22 Dec 2026 22:48:58 GMT",
+      "query": "\"Brookfield Asset Management\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "a4d6a3090297dc1e9d0c8e40",
+      "title": "Yen pares gains after Bank of Japan delivers expected rate hike - PrimeXBT",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORGFHOEE2Vm5VMFZ4THRPUTJRb0N3VWdGNmhLQkU4cnVzTmJJaUtGYjFWVkIzYTBCeTlXaUM0ZjZsd0pfRXRuZ01mdGFrYWpmZVEwWmlnUDh4T2hac0pHbVI0SXVjN0JjenVuMWVvdUtrdXpodEJ4Q2dRSWY0WWFiM3R6cktqYV9hczJMS2hCYllENVhi?oc=5",
+      "publisher": "PrimeXBT",
+      "published": "Fri, 18 Dec 2026 19:02:32 GMT",
+      "query": "\"Brookfield Asset Management\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "edb8cc4f4a0a2cd9c8ed59d1",
+      "title": "ArcLight and North Carolina Investment Authority Acquire 65% Interest in $3.4 Billion U.S. Hydroelectric Portfolio - The Manila Times",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPRXZwZW1CelRZcGJwdmVEcXlwN2pUYzdWUWxWME1KV19HTFhQa0phc1dZRFZiVzhRekNjd0F3T1pxSjlEeDVLMnA5VzBub25IRTVxRnhZcklFQWF4cDFBR2FEaElHUU9LYkdSdEQ5dHJ1UGVCcXNjRUpDZldneHZKWVVwRUsyNHQ4MXNwN0dGeFRMRVdmWFhiZnVLRy1LRkFhOW5kaVB5ODktMDB1ZE5pVWJaejloN1pYZG5wX1NUQi1tWDdEeTVLWnh1QUdGaWpYNm5HWkM3TUszZXYtTUJpWndCOW9vb0hTRXM5YnM0b2stekNKZjBjYzZrOWNYOU5ka0E0UWVWYlZxV0RWNmZjaNIBlgJBVV95cUxNQnd4QkpzWEVGYkVrYXhnS1lJWUJLTklKUEp3TGJsWXM4SEQ5d3hzQzFWLVZaSHl6REdJREhwUlZDTDdkM1BJbmk1TGxMcUdKaVZHbVdwWXo3bkZ4RTJpVHhsVzZIUzNlci1mMW8wTEo2RlNtT3RMUnJOWjVFcFJ1X0pGemFtSmdaLTJSUE93Mm5OOFdmMWExaU9YN1lTODByRDlBYXZWMlhJeFBZZWdfS3ZINGVPNE55UE04ekN1ZFVqcm1mSnNrWG5FZGVmWC1XQXFpNzNPRlIyRnlqNWoxSTRmMnlCT29JY3lIZEZKUWsxWlg1NHh4VWZycXJaeXdBYXpKWGtrdUx3bmczR0hSUWhLUHZWdw?oc=5",
+      "publisher": "The Manila Times",
+      "published": "Tue, 22 Dec 2026 22:19:11 GMT",
+      "query": "\"Brookfield Asset Management\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "a72515b5867dac9e0ae900f9",
+      "title": "Major US marina owner acquires Hurricane Hole - tribune242.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMk8zY1dDNG9aRTN5U0tlRlIxbTFKT21IdnlTTFl2RmJjWG9aNkxlMW8yM0FQSTZ4bW0zWG5RMGVuemQ4YlR3NlRmQUozRUF2RmljalNRalZTUGtEUjFUMnZwRldhU1o3Q25FZThEMWx0WUM4Y2Zoa2dHSUhtU1YwRENhNm10ZkIyUjdGTG5jd1Z4SjJqSW13RnNXMUo0ZGVEV181M0FSNXY0MGRxTFVCSTJvY0JkMTVvMUFPbXIzNlJwRFVCNUhqdklxdw?oc=5",
+      "publisher": "tribune242.com",
+      "published": "Tue, 22 Dec 2026 17:37:12 GMT",
+      "query": "\"Brookfield Asset Management\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "464538abad249ba5181af3b7",
+      "title": "Weerawong advises UAE’s Eagle Hills on $5 bln TEN Bangkok development - | Asian Legal Business",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVGE5end2ZjFZRDFTb2hhcUFBNTVnTUhSWXpBUHU0Vk96MG5nNUF3S2FSUUNfNXRNZlhYczFJSVhWNEx1Vm5uWmJpYVpjNjVsaVR6VzNESjE1VHZXM3ZKVmhQbWF5X2t4cHdYWDFRUllPXzRWb283UVRWbk5vRnNxVHd1Z2hjTEpHazZFSEt0SDFUQnJKUmFQQXotRWFhZV91YUtlZV9ndVVlWmlmVDBETnZkNmMwUQ?oc=5",
+      "publisher": "| Asian Legal Business",
+      "published": "Mon, 21 Dec 2026 12:00:00 GMT",
+      "query": "\"Brookfield Asset Management\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "e8efe470e5896c028a091eac",
+      "title": "Brookfield Renewable Partners (NYSE:BEP) - Stock Analysis - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdi00ZERvNUxEYnBPeVJBSzlHX3g2NTJYSFlQMzNObUU4SmtsdW9ZLThiS3JCSDRja0FnaFdzQXBzeUREcnJXTmN5U0VmZzB2NTQ3OXd1Qjd5S3p5cDN3SVVvdlNuOTNDYTFUSE1jVFdva2JGbnhvd3VaZ1dOclQxQWhlSS00SmM?oc=5",
+      "publisher": "Simply Wall St",
+      "published": "Tue, 22 Dec 2026 08:00:00 GMT",
+      "query": "\"Brookfield Asset Management\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "c82767872b1aecba5fc4bd19",
+      "title": "Canada’s place in our global portfolio - CPP Investments",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNb0JMODUzMndlUVNzYnlVU1gxYTdNZGlBY2FRTERLOHdXTEM5V0ZTbUVud2hPY3FFYUJmdGc0NEo5X3FOQVRXV3hkb0Y5UE0ycHdObW53Y19peUlXYnhPYUZxVXdfNndMbVVIeVFBbWQ5c1VISzhDZHJnWTBKMlN5aVRJQnJ5MGJQR1E?oc=5",
+      "publisher": "CPP Investments",
+      "published": "Tue, 22 Dec 2026 21:50:34 GMT",
+      "query": "\"CPP Investments\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "331515fa3c44ee98fcc86f9f",
+      "title": "ChargePoint - 2026 Funding Rounds & List of Investors - Tracxn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSWdPTG04RnhCUXpsV3psQk9vLXF5ck83Y3JVUkZFVGJ1eXR3blgtMW9pbUNhSmEwUjhtaVRBejZib2RVcTYwT09aS24zOVd5eUF5ZG9Edy1kSzQyWjZXdzhGYXlLRDBwYTUwRE5mUUJCemI2WXJHbzBPZzVvSno0WVFybllfYTEtWC16RDRJVEJGUWRUTy1veTQ4T01kSi1MUVJNa3VselMzZFItRng0?oc=5",
+      "publisher": "Tracxn",
+      "published": "Sat, 12 Dec 2026 12:25:19 GMT",
+      "query": "\"CPP Investments\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "f20d24aeffef9d42026e2357",
+      "title": "Blavatnik Acquires Brian Roberts Stake in Versant - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50SGVzclIwTG1uemN6bEdMSDA4STh3Nk9DRXlmcEpucDU0UTNMdHhzRzRKanNnRkdYZjExN3FlbENGYVY0RTRwY1l6MVk5TmZUUHNLdXBhNjkzODFFR1AwQWdrLWFKVHctSmd6dENxclA?oc=5",
+      "publisher": "cwibc.co.id",
+      "published": "Tue, 22 Dec 2026 15:54:25 GMT",
+      "query": "\"CPP Investments\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "f55519f7a9ec189bbe32a636",
+      "title": "Trafford Centre Put Up for Potential £1 Billion Sale as Parking Rules Change - gadget.qoo10.co.id",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVGJmbjFTNWdIX0h5TEhyWDR0ajQtZmZXWFBWalJRd2dZVExtQm1wdzF0N2ZrX3A1SmRXdXBibjRPdzZlUW0yb0pTSldKbFpMMEFBZDhMSHd4M2Fqcm1oR1U1WjM5S01adTY1OEdQdG5qWXRaUVBfYkU3cDZIY0RHdV9mbVFCXzVLYW5ZWDl4MDhqU3RV?oc=5",
+      "publisher": "gadget.qoo10.co.id",
+      "published": "Thu, 24 Dec 2026 09:05:43 GMT",
+      "query": "\"CPP Investments\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "07b5ae0ffba986e0ba3758f2",
+      "title": "Canada pension fund OMERS turns to external infrastructure managers after setbacks in direct deals, report says - Asia Asset Management",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeldBclZWTGpxYWZHZVhfb096Zzh3NmlsQnNDNndHU25DY2x3WE1FSE8wYUdNU2dsTWdkWm00RnJ2Z05ZZm9WRi10RF9tUnViWU5lM29IOXI1c2RPQmJzaXYxcDdrclNlbWpUZ3B3b1c2NENFa2FDUkJJNjAxVm5GUXFYZXBNOEpiTmExcw?oc=5",
+      "publisher": "Asia Asset Management",
+      "published": "Sun, 20 Dec 2026 17:14:18 GMT",
+      "query": "\"OMERS\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "e55940d068189e4639c1b598",
+      "title": "BridgeBio Acquires Long-Term Acoramidis Royalty Interest From OMERS for $25 Million - citybiz",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY2V0MFBUUzFHMnNhOXhENlVVdW9RckdTMnVQU3Qtd0FDazFVSFBFUnh6VHJqNnNVdEF4LU44T05JWERNYmNUQWE0STZ3QnlTTk5EV09GV0I3VkJFeGhsWWw1SjltVHpXQWFUVVJfMGFxY0pWczc3dVNvZnFLaExCeVlCZEgzNFlfQXNCWWxsMEpISHhtS25GQXl6eEF6Sk42dVVvbTZfaGkwTlBuOS11ZmZFMVFkMGRjZHBlT3d3?oc=5",
+      "publisher": "citybiz",
+      "published": "Mon, 21 Dec 2026 19:02:14 GMT",
+      "query": "\"OMERS\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "e71fd737a40b9a97efc3345e",
+      "title": "BridgeBio Acquires Long-Term Interest in Uncapped Worldwide Acoramidis Royalty - The Manila Times",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYVRmUWFlT08tNmhTajVtTlRvOG9xSU0xVUc5ZHNSaUYwMkhHbkZOUVlqWXVMZEpiX0JoQ0NVcVZWQUcta2JIdmJtTkJjVk9BMTJaX2dGVU16V00wVGRpc0pibVNqaEVpVGhpRWI0RHF6cjE5aU04SnV0Ti0xa3dOSkdaN0dFeTBTUndwWm13RHZUa3pyZGc3WGsyUWJJNkpSckxwSVRSS3VGeGJ4eHV1bGxMZFp6dHhTSDFjVmxfUDRqZXdlcnpYeE1ueVhONGgwcjQ2VU92ZjhOUHpLdER2MHFpZWNQM0XSAewBQVVfeXFMTXVfMU1xV041REN2SnhhMmFMMEZRRm45M1NaQ2ZBYXhFS0dpVXAxaHhjYjV1b3pZbUt4a0R4cXhpU0RfSzRmQzA1cTlrOEsxREpzcWlfeU1QbkdiSXp1R08xYnRoZlhUcGxVQS1CaGJIN2pxb19HcHZnaVFhTWZOMmlPMndGcXluRkpySU51RDQwcTRUOUZhUlBUTUJXMXkzUkxDa2ZYMGZ3dDFsQXRSWDV5YWpQUTQwcVg4cTZUS3dXQl9idnZLU01sMTB3cWQ1NWlUQUtPZi1rV0RaUGFwS2Q3MWM1NEhIdVVib0Q?oc=5",
+      "publisher": "The Manila Times",
+      "published": "Mon, 21 Dec 2026 13:33:31 GMT",
+      "query": "\"OMERS\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "bd05726d9feb28ec4a754619",
+      "title": "Tokyo Tatemono Joins Its Second Data Center Development, in Osaka’s Hokusetsu Area - estie",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOFhMdGlZZTJJQXVXUVdaQ1Q5dGNJQ3R3bTdSbHFiWWRfQU9PQkUzVkFHLVR4VTJ0dDlYNWM3X18xWGJjQnBBLUpMalY3YVB0ZFcwTzZuSlI5VGNEV3FSbG9ESEFHRExRcVdBc3VoNmpXZlN6dXJYd1ZyMTROalc0Rg?oc=5",
+      "publisher": "estie",
+      "published": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "query": "Japan (logistics OR hotel OR data center OR infrastructure) fund acquisition when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "8b111f479acef4ba81b95fe3",
+      "title": "After 'doubts' hit Oracle’s $300 billion deal with Sam Altman’s OpenAI, one of Japan’s richest man’s Soft - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOVi1vV3dtRXlQZHRBTVhQUFFLcG80bENCaWdPRWhrblpWTmVGY3k2VjBzT3FPU21vX0ZSbkpwZjNDdG1oalNOMFV3dTlEZGVMbVpDR21wSXBHNEluV210TlhYVEpXTW1IY01hX0tKamozM21WaFJubDVwQzNpZG1kX2tmWWZjbXdtTDlvb1FUVzZUaVZheWkwNGQwZVNkRm5qT1dtbzBLWGNnRkdOMVZFUGtEbHBWVWtSelVsQUNqeFpZWkdUUnlnSWdtU3k5aGhMTFFoN2hsRGlsSDNkYmtLVE52VDJjZzBwR3NjakxONElmeUlBREVVZVgxWW9QQU9YMUJ4WTlHQ3l2ZHk2WlJzSVp4SDAyTmttNGR6S0VoU1ZsUHBKRDRIdHFiR0F2U3pBT01jUnNmem9abUVWUFQ1U2NUNHBkYldnMFJuQkVVNHV1d3UtbjlCUWJFbUFrcXBZMWxHUVlMWUVrQXB6ZHdpVTdrSVBLNWvSAfwCQVVfeXFMTy1jX1dwSzlpV2hReTlEV1ZSRGxLQXZlWUxKSVRKR2FDRVlPZS0xc1BwS1pGNHZMTnZBZU1ubzFuQ08xblA3ajFhTDdOYXBTWVpFbTU3cVZodFZjVHJYd3BLRV91ZWEyaHJtcktYLThFMzFGdm51UkhYd05LRVVMZWdZNjc3VUNoT0xDWWVvUUpxakJKLTJIbnRKLWY4TldUNTJkMkZaaFdURWVsc2pUTFBYNzQ4RERaSmM3dUhqOUlGMnYydzJUNE9NLUg3bnh2eC1LOTNuRmUwaDIwQnZab3RCRjVrMjdhcU9jeGxCMkpodmxKZjEzeWpEUHF6RkEzU29SalVpOVhDbm85cDZKZkpPZTZ2RXdXNmlJWVY3ZWUwRnNKYlNPa0NxTTNhYjhHcnZNUTFJUzJCT3lydy1fTTdQV0RaeVRvc3dMWWdxTHltSU4zelhlelQ2alpFOXhGWTdHNW1YS0lHZm00bERWQldPbndRdGIybDZXdDU?oc=5",
+      "publisher": "The Times of India",
+      "published": "Fri, 25 Dec 2026 10:39:00 GMT",
+      "query": "Japan (logistics OR hotel OR data center OR infrastructure) fund acquisition when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "93b5ae04e73fccb9ab51673f",
+      "title": "Vortex Acquires Retail Building in Nagoya’s Sakae for Its First VORT Property in Nagoya - estie",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNalZsdTRPU00wbFFPT2c3MC1NdEt4RG1BaUx6aGZ4MmVZUmFzSmQ4b2RWNGZCSEtZbHFWTzE1UXdVZkpBTmtvN3hZSXFpTHhZWXo5TFBNZ1RsaGlFUjROVWc1MEFDNWw5TGlCQTFQOVp3MHdpcWZ5dXg3YWc1RzE2cQ?oc=5",
+      "publisher": "estie",
+      "published": "Fri, 25 Dec 2026 07:45:34 GMT",
+      "query": "Japan (logistics OR hotel OR data center OR infrastructure) fund acquisition when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "a43fcde249a5755a58312597",
+      "title": "GLP J-REIT to Sell Logistics Facility in Noda for JPY 6.5 Billion - estie",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOTFNVUwxU09aVG56MURkZ2R1NkNoSXlRRmhGRXFfMVRPR3phZ29PVF9oSk9xRGtsSDJueFdQV2tzZ0VNTXBnb2RtYTlHajN0Q2dGSHQxazZqcUYxZXQ1WTI3ZERUanVJQ2lWYXkyOEFwVm1TUlZrSTZqZ0VNWFVLMA?oc=5",
+      "publisher": "estie",
+      "published": "Fri, 25 Dec 2026 01:18:35 GMT",
+      "query": "Japan (logistics OR hotel OR data center OR infrastructure) fund acquisition when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "81cc0bceb9c023b8726437a7",
+      "title": "GLP J-REIT to Redevelop Fire-Destroyed Warehouse Site in Osaka’s Maishima Into Cold Storage Logistics Facility - estie",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYmpaanU5RjRUY2MtV3l1bTFUdTNZUXFyRHNKLUZKTHdwb19ZUmphclFZTXFiY05oZ3V4djI4UUR3UDZDOGYtVnB3aGs4TTJSOUpVTWJXT1l6cVEzTXZPeU1jR2Q0Y3pleW13ZjY2QzI5UzdiaWJZMm12N0xhNXRoNA?oc=5",
+      "publisher": "estie",
+      "published": "Fri, 25 Dec 2026 01:18:39 GMT",
+      "query": "Japan (logistics OR hotel OR data center OR infrastructure) fund acquisition when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "93d92fb4f564e1b9d20a70cc",
+      "title": "Hankyu Decides to Proceed With JPY 820 Billion Redevelopment of Hankyu Osaka-umeda Station Area - estie",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUk5tT0ZMcTNOekdHY0ZobVJHSlNYWFFGZnFSR0FRZnVwaG9DSjF3bW9xYlZqc1lUY2ZIRlFnOEcwNVdrMVRmbGlSUzFXTjRrUi1uUUk2MzczekZNWU51eHFQNFFJRlJCaHhBcDVQWXBiak9OZWd2T3NjZWprSXdjSA?oc=5",
+      "publisher": "estie",
+      "published": "Fri, 25 Dec 2026 01:18:25 GMT",
+      "query": "Japan (logistics OR hotel OR data center OR infrastructure) fund acquisition when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "3bacf5b393e96df0eb26c1ba",
+      "title": "SoftBank pauses SB Energy IPO behind Ohio AI campus - OpenTools",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOEIydnRhUDBpR0dzWm1PaWNwNGJLRThSaVEzbXppU29tN20zQjFXYldxbGd1QWw1cDZqVVNFQVkyV0ZMM3B0SHlReUFJSnZSMlVpN1VjVm5HODdpS29Cd0VXU3FYdWgtc1JGaG92eW5qc256Q09rc0dWTUJSa25LakRELWlYcU5MWEVWRmpJOFFqcHNYN2c?oc=5",
+      "publisher": "OpenTools",
+      "published": "Fri, 25 Dec 2026 12:32:38 GMT",
+      "query": "Japan (logistics OR hotel OR data center OR infrastructure) fund acquisition when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "0ab2b0036eb02a99f56e0d28",
+      "title": "外資の日本企業買収が過去最高8兆円 投資マネー、中国敬遠の受け皿 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tUG5sSElkNlBMTHFZNVljdVFsaDRkSDAzdUVXTEQwZTI2YWoyU0ltVlZGcXY3R0twUFg0bHVhYlJ3SG5uVUlocnR1SWxaaTRMRzE2VXhRb3ZiV2U1TnZDS2J1X3RTa0lpYV9Kdw?oc=5",
+      "publisher": "日本経済新聞",
+      "published": "Sat, 26 Dec 2026 02:00:00 GMT",
+      "query": "日本 (投資ファンド OR 外資) (TOB OR 非公開化 OR 事業買収) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "df1b6de0710b81e29ec82136",
+      "title": "投資ファンドが「3ヵ月以内のTOB」検討、思惑買いでストップ高…プライム値上がり1位となった〈注目銘柄〉の正体【12月25日の国内株式市場概況】 - ゴールドオンライン",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xQzZENjQyVHU4eUdPdnNrckk4V3hyLXNxcGdPLTdHem91Z0YwXzlkUzZLYkpTdVFNQ2xIVUJhMUQ2cjQtSk1VdS1JMTgxRnlaNUlLenl4MW51X2s?oc=5",
+      "publisher": "ゴールドオンライン",
+      "published": "Fri, 25 Dec 2026 08:00:00 GMT",
+      "query": "日本 (投資ファンド OR 外資) (TOB OR 非公開化 OR 事業買収) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "5dc481e7b26c6c338c65d360",
+      "title": "鹿島、「テトラポッド」の不動テトラにTOB 626億円で子会社化 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13STloejNOcEdIcDFldmNLY0s2RXZEV2ZPOTBqT3dvcERqd2VqUFNHcGhGWklYNWJDZnYycmZ6Zi12RXhSX0pVblBBODJTbmx6VkVjd1h3WmdYV0hpRDNsMEVtYmhTQkNzalRJUA?oc=5",
+      "publisher": "日本経済新聞",
+      "published": "Fri, 25 Dec 2026 07:39:31 GMT",
+      "query": "日本 (投資ファンド OR 外資) (TOB OR 非公開化 OR 事業買収) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "506d87d662b448becf91ef5c",
+      "title": "投資ファンドが主要株主に 小林製薬、創業家側が譲渡（共同通信） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OVnlJeTlKek1WZzUzRXZkSlZKQkNqVDBqckpvV1FYNmg5NW0xWE9lM1ExdVZtSHVTdzdiblhYSnhBLVl4S2RPdlBQb2ZqZUhCaEp4NTFLUnpWbjBIUlhOVWxqRFlLSk1WNjA3WmFuOTduR1F1TEs4cTdYNlNqaGc?oc=5",
+      "publisher": "Yahoo!ニュース",
+      "published": "Thu, 24 Dec 2026 09:41:11 GMT",
+      "query": "日本 (投資ファンド OR 外資) (TOB OR 非公開化 OR 事業買収) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "a809dfb4873acaed207c0b3f",
+      "title": "カカクコム争奪戦、LINEヤフーがTOB価格引き上げ＝3850～3900円に(時事通信) - Yahoo!ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPclViTS1WVkZLZmFwM0xYN0hpd1lNaUZHei0xdXpTc1hxNndNaWdoSmxKcUpub2ZkX1RyaklKYVpzX3VRUm1IaVhxc2N5ZnY5bk9kQTBzT2l4ZVRVcmJGNFI5RXloYzRBNGpWUVNSRUNmT3dIdk9CNE5Yei1hazYzWkpLblFGaDQ?oc=5",
+      "publisher": "Yahoo!ファイナンス",
+      "published": "Fri, 25 Dec 2026 08:02:07 GMT",
+      "query": "日本 (投資ファンド OR 外資) (TOB OR 非公開化 OR 事業買収) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "4dfa7e79452bd555ab0e65d6",
+      "title": "カカクコム争奪戦、LINEヤフーがTOB価格引き上げ（時事通信） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94WE16WXFGem9JdDVvZmpoRHh1Q0ZzQmd1ZmY1YWhqOUdoaEtBc3FLSTFvVm42OUR6d0VLWjI1eTBjQ29JbFI1RHRfbGtYOUxHb1VzaXFpUFJhaW9LVnNmYXloU3VOcXNJZG5XSmZJX00yblBxSnQ2dnZMLXlNa00?oc=5",
+      "publisher": "Yahoo!ニュース",
+      "published": "Fri, 25 Dec 2026 11:00:41 GMT",
+      "query": "日本 (投資ファンド OR 外資) (TOB OR 非公開化 OR 事業買収) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "a86e6be8a9e65b695e522e8f",
+      "title": "しまむらは堅調決算と韓国進出、小林製薬に非公開化の思惑/日経平均反落【今日の注目株＆日本株市場見通し】「デイリーZAi」12月25日号（ダイヤモンド・ザイ） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yRzFBQlY0dlhpTU5Yd1JMdE1uNXdFc2pJd2JQTlJ0ZGpxTE1NQXlrZXN2QkFKWDFsU2hqNFR6aE1QdzMwYzlvTHVraGc2b0RUNTNhLWZVbGFyaU4zdGFlOElTWE9Qcm1KWk5SYmRzbDA0VU5mS21TLTRyVFVyem8?oc=5",
+      "publisher": "Yahoo!ニュース",
+      "published": "Fri, 25 Dec 2026 11:10:27 GMT",
+      "query": "日本 (投資ファンド OR 外資) (TOB OR 非公開化 OR 事業買収) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "78b9d8d867a2784da017d4a6",
+      "title": "オアシス、ニチレイにTOB検討 保有比率10.43%に上昇 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlY1JYTU9JR011VjVUbVJjdjAwRUZ6ZHZUazE4SXctOElEVURaX0FQRjdfOXhDRnoyZDVOdTRueXVENWVwZkZYdzhjR25CcThWMW84LWltR2V6Q1VsV3hJbWVjUXJHb1IzSm9hVzl4TW90SEpN?oc=5",
+      "publisher": "BigGo ファイナンス",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "query": "日本 (投資ファンド OR 外資) (TOB OR 非公開化 OR 事業買収) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
+    },
+    {
+      "id": "3d24e3f251f360f0da50f598",
+      "title": "オアシス、ニチレイへのＴＯＢを検討 - ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPajZHZEMyd2JxZ0lITlZRV2NoZWpYSkc3QUhPNzd3NUJOdGstUlEtOHhNOTdCWG5VODJzbm01bkozeEdfUHFuNzZIMi1ESENDc0VoYkVIV0huazJveG92S291M3hJd2x5VDJNcy1MWFh3cy1WMmFxMFEtbmVJaldqMW5R0gGHAUFVX3lxTE9HNDgwUF9jZFQtT3BYTFlDV1JuZWhnd3l3RjQtT0ZEelJrTHNBXy15R2ZIMlQza3o0STFsVzYwcjhpY0dXR3VFRWZnbG1oZ3I1TmNxV25kMm1obnl0MGZERlBpMklyYUd2RmQzaXVuN1RiWER1QmNLaDB1bVVNWWxOdmYwUlphbw?oc=5",
+      "publisher": "ｄメニューニュース",
+      "published": "Fri, 25 Dec 2026 10:31:00 GMT",
+      "query": "日本 (投資ファンド OR 外資) (TOB OR 非公開化 OR 事業買収) when:14d",
+      "first_seen": "2026-12-26",
+      "status": "unverified"
     }
   ]
 }

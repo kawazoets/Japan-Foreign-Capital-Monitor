@@ -1,0 +1,80 @@
+{
+  "date_jst": "2026-12-26",
+  "queries_attempted": 14,
+  "queries_succeeded": 9,
+  "new_candidates": 43,
+  "total_candidates": 543,
+  "selected_investors": [
+    "Starwood Capital Group",
+    "Warburg Pincus",
+    "Advent International",
+    "Ares Management",
+    "PIMCO",
+    "PGIM",
+    "Brookfield Asset Management",
+    "CPP Investments",
+    "OMERS",
+    "CDPQ / La Caisse"
+  ],
+  "results": [
+    {
+      "query": "\"Ares Management\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 3
+    },
+    {
+      "query": "\"PIMCO\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 2
+    },
+    {
+      "query": "\"PGIM\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 10
+    },
+    {
+      "query": "\"Brookfield Asset Management\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 15
+    },
+    {
+      "query": "\"CPP Investments\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 9
+    },
+    {
+      "query": "\"OMERS\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "result_count": 3
+    },
+    {
+      "query": "Japan (\"private equity\" OR \"sovereign wealth fund\") (acquisition OR stake OR divestment) when:14d",
+      "result_count": 13
+    },
+    {
+      "query": "Japan (logistics OR hotel OR data center OR infrastructure) fund acquisition when:14d",
+      "result_count": 38
+    },
+    {
+      "query": "日本 (投資ファンド OR 外資) (TOB OR 非公開化 OR 事業買収) when:14d",
+      "result_count": 26
+    }
+  ],
+  "errors": [
+    {
+      "query": "\"Starwood Capital Group\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Warburg Pincus\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Advent International\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"CDPQ / La Caisse\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "日本 (外資ファンド OR 海外投資ファンド) (買収 OR 出資 OR 売却) when:14d",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "status": "partial"
+}
