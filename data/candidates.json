@@ -5891,6 +5891,176 @@
       "query": "日本 (投資ファンド OR 外資) (TOB OR 非公開化 OR 事業買収) when:14d",
       "first_seen": "2026-12-27",
       "status": "unverified"
+    },
+    {
+      "id": "9b7d094ca3fc9a1257fb1f92",
+      "title": "Intertek stock rating cut to Neutral by UBS on EQT acquisition progress - Investing.com UK",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbkJnbVhnZFVCRVZjSndYb3A3R2YzcDNEWl9hT1VYRWRMZTk5ZGd3dEVkcWQ4dTc4N2w2eVlvZGhUWUpSZkRQbDNZMk9GMGlJbW1KcFhxLTlBcjRXNzJCVVBTd2RMN2lnc0tPSjhKSzZUNlp3eFA2ZjdpeEFacU0tMUwwUXJ1VjRBUUZPNEtSdExOd3ZEbXU1YjI4cEU5TG56SlgwTkphZzNxbGdNcDI1WW5uVFdHRFhNb2lIT3IyZExoaUVUekpsdzQ3UTQ?oc=5",
+      "publisher": "Investing.com UK",
+      "published": "Wed, 23 Dec 2026 06:56:00 GMT",
+      "query": "\"EQT\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-28",
+      "status": "unverified"
+    },
+    {
+      "id": "5cd6bad15031d7416971b035",
+      "title": "Global Investors Pour Nearly 67 Trillion Won Into Japanese Firms Amid China Tensions - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CNzVGMGtvRG5raFlNVDBDZ25oZjlXbFlJMUN1XzZqUV95dGN5Mnc1a0p5bU5ya2pmOG1jX0ZQd0NsRUQ1TUlhVDZTUXhDT29xVWY4V2tNWS0?oc=5",
+      "publisher": "파이낸셜뉴스",
+      "published": "Sun, 27 Dec 2026 03:23:30 GMT",
+      "query": "\"EQT\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-28",
+      "status": "unverified"
+    },
+    {
+      "id": "669c802c83cef24b26dce74c",
+      "title": "Blackstone completes Skroutz acquisition in deal estimated at €635 million - Ink.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQk0wUDlKM0FUbnhyYTBPNEdRQmc3SUtmQy1pTzhXdG9XbGR2WGNiSl9tYUpfQmFFVjJKTE1UMDNJcnhlWm5DNG5pWXBkSHkxdmFTOW1ZbW5nWnVkYVBZS243Mm5wVHNZRmUyYk5kNkVPRmg4OUdkQ3BQVzZWODlqZjJsczhYZmxJbXFCT0pUdlBfMHAxVktSYy1jeWhoQXF5c0c5X1ZSUjI?oc=5",
+      "publisher": "Ink.com",
+      "published": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "query": "\"CVC Capital Partners\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-28",
+      "status": "unverified"
+    },
+    {
+      "id": "57141b2195fc52ab2be9ca05",
+      "title": "NSSK lines up holders for a Kobayashi Pharmaceutical bid it has not yet decided on - Tokyo Brief",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVEJ5V0hDbFFfRWhkaUNBSjNQU3NqN1JOSVotcWprOVFnQXRlcFh1SDd4bkZ4eWEtekxmaHoyYmsyelMtWlV3aVRFaFN5b0FTMGRXQ1NhQ1BNVld4TndpTks5OUpMVDRaUUVUcHFSRjlHbXJDaml2V1c0S0xwUWI5ZzdETmxYTUhieW1uOVdBR3VpVEU?oc=5",
+      "publisher": "Tokyo Brief",
+      "published": "Thu, 24 Dec 2026 11:09:26 GMT",
+      "query": "\"CVC Capital Partners\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-28",
+      "status": "unverified"
+    },
+    {
+      "id": "fe2f31a58334535b555e537a",
+      "title": "Rina Group Welcomes Permira and CDP Equity as New Strategic Partners - jiji press",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON2xzamdmZVQyaVpDMHUyMFQ2cmppemptY3NBSGxKcUhBU1N5NnM4N1NxWGFIUC15Vks0eTk2U01iV25OOUo4cFZEWS1udlBFd3A4VlhnR2hXbElrRUNsU29nMW1RX1lTaS00c3I1Z1JtV21KZEdrSk5OdlBwUzBOZERRYnc?oc=5",
+      "publisher": "jiji press",
+      "published": "Wed, 23 Dec 2026 17:20:18 GMT",
+      "query": "\"Permira\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-28",
+      "status": "unverified"
+    },
+    {
+      "id": "ea8c1673c507ca5e51705b85",
+      "title": "Partners Group blames State Street for fund reporting error - Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdF85ZkNnLWRfMmtUNEdGZ045OUR1bDB5XzZOWVBBWWdMa2hvdkdqUm5RUWRSMFJOSFYtZzhDdTcwNHNBLVNnaWowQUNrbEltT1Jvd3Y3R0tOWnNEY0oyYW8tdFhWRGxFMjE3U2x4SG9NdnpieXM4ZnNlM2pyNmYzREJ6dG4?oc=5",
+      "publisher": "Financial Times",
+      "published": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "query": "\"Partners Group\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-28",
+      "status": "unverified"
+    },
+    {
+      "id": "756dd1eea7c4bce6c22d5219",
+      "title": "EXEC: SGB 2026 Year In Review: Active Lifestyle M&A — First Half - SGB Media",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTllsOE14RU9yUV9fQnNvUk1aVjZfcnZ5S0tNQ2dyb0JXN0g5ek5fWjZfSjRXclpEazhySGNSdl8tbWcyNGdINHFxc0VDblktT0tON21aSUQ5cExOS1pMbzNBSUp1a0lGMXdyb0ZFcS1ZcHVvdnVGMm9QeU9KNl9xeHA1cHZTMVE?oc=5",
+      "publisher": "SGB Media",
+      "published": "Tue, 22 Dec 2026 17:57:57 GMT",
+      "query": "\"Partners Group\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-28",
+      "status": "unverified"
+    },
+    {
+      "id": "52e1b57f30817e9f34bbe36f",
+      "title": "Shell to sell its Silicon Ranch solar stake to Apollo for $1.46 billion - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMXJSZm16UUlTTVlCYWVLNkFfRFdoWXBYSl9oUWp2U29wSElFczc2OTloUDBxZW1xN1lzWElkSFlSckR6OC1oLThMUVRMWWxOSUFLWFl6SHVWSEJfcmEtck8tcU9TTmxIVjgxTFJQRnpQelM1VW1qWG1tbWVxT1JyMnRhT1o3MHNGRWlTam0wbXEzRWIz?oc=5",
+      "publisher": "MLQ.ai",
+      "published": "Tue, 22 Dec 2026 15:03:57 GMT",
+      "query": "\"Partners Group\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-28",
+      "status": "unverified"
+    },
+    {
+      "id": "53cc44389c829d612babe0c4",
+      "title": "Abrdn Asia-Pacific Income Fund Q3 2026 Commentary (FAX) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbjdBS3NBUHpsdkZaSHpVQzJTcWZGc3RNSjVYNFZtbEhwZ0owdjRkNmZ5dHZoRlVtVXkxZTk0LU9uSFZEa3pCUnZ0LTg0MkVNT1RIdmJoYUJWVzMtNl9kYUYwR1Vub1VfSHExTjJnLS02R0JBeGxMU2NSaVFRN2twV1BmTTZOcXBTZ3dkaFdvNHF4ZXJ3?oc=5",
+      "publisher": "Seeking Alpha",
+      "published": "Sat, 26 Dec 2026 02:10:00 GMT",
+      "query": "\"Aberdeen Investments\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-28",
+      "status": "unverified"
+    },
+    {
+      "id": "ae94de63bd9159443db7da83",
+      "title": "Where should you invest for 2027? - MoneyWeek",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02TllEdnV1OWh2b0lLWkpTbFJhRDUzamRxVXFGWVlBdERwYzJsWUlOeUJ6R2RCLTl1ZFo4UVJaZ2xZdm0ydHhZSXROaGY2aGNrSjRJY0FKTmxBZk0zTHc?oc=5",
+      "publisher": "MoneyWeek",
+      "published": "Mon, 21 Dec 2026 12:16:28 GMT",
+      "query": "\"Aberdeen Investments\" Japan (acquires OR acquisition OR investment OR sale) when:14d",
+      "first_seen": "2026-12-28",
+      "status": "unverified"
+    },
+    {
+      "id": "513b91e24a58e2b600543dbd",
+      "title": "Global Funds Sweep Trillion-Won Deals as Korean PEFs Focus on Exits - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV25fYXpWWkd0ME9LSEtQVFA2WVRtaWkyejQ2UkgzcmRkdVJFM2Z0eXJhZXNHWkVRZHRLaGhlRzZRUC00a3pycDl2VmVJT0k1M3FsVjJaOGVsbUw1Vi1JOTB5NmlSbnliOGMxeVV1eUpyVTZkakd1RFZfbW1ZVXpyV1lEMnpjaTFPQkd2NWhFWmFmbHI3NE4wNnRVTkh5OGM?oc=5",
+      "publisher": "Seoul Economic Daily",
+      "published": "Sun, 27 Dec 2026 05:41:50 GMT",
+      "query": "Japan (\"private equity\" OR \"sovereign wealth fund\") (acquisition OR stake OR divestment) when:14d",
+      "first_seen": "2026-12-28",
+      "status": "unverified"
+    },
+    {
+      "id": "19f2ce4a5fcb01cdb32a2298",
+      "title": "Masayoshi Son’s $500 billion data center bet tested by unit IPO pause - The Japan Times",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQVRuejB3bzVIZnVjX0kwdzJoTFlERDJ0czk3ZXFGanMyYWpPaG1mOGVCbl8wd1NNcm13NmJWazdrNVRFRXl6akxqa0F4Q0Y1bTlCTzF0bTVyUGg5NXlHcnlnb3daOWNDSGpYNlVXek9tNHJZcllWMEJvUXpKSjR4OU9jN1NwaTBYMUR3bWVmMDc?oc=5",
+      "publisher": "The Japan Times",
+      "published": "Fri, 25 Dec 2026 03:59:00 GMT",
+      "query": "Japan (logistics OR hotel OR data center OR infrastructure) fund acquisition when:14d",
+      "first_seen": "2026-12-28",
+      "status": "unverified"
+    },
+    {
+      "id": "65662549b237fe5daa3635cd",
+      "title": "Saudi Telecom Agrees To Buy Jordan’s Umniah In $575M Deal - Forbes Middle East",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR0xGNTNNQWtubTVKTUE2MDVKSDhEQjU4X3ZYOUlGVVZEemVRZnFrRHBEeHpTSTRZMEhnU19xZnhyOXAxQTNjVnhsYXVVOVl5bTI3VzhFVkZWLVA4bVZQc3ozTDVWazc3blBuVzhIZTQzV0xYa0JYMmdOVzl4T0szc2lwWDBTT0ZqVDU3NWFTeVVlUVpGd3JQVkFWZzRFUFJaS0hES3NlUi05THc4NmhKdGk2QQ?oc=5",
+      "publisher": "Forbes Middle East",
+      "published": "Sun, 27 Dec 2026 09:37:08 GMT",
+      "query": "Japan (logistics OR hotel OR data center OR infrastructure) fund acquisition when:14d",
+      "first_seen": "2026-12-28",
+      "status": "unverified"
+    },
+    {
+      "id": "b0e10fe848083939690b87b2",
+      "title": "KFC Japan investigates possible data exposure affecting up to 17.45 million app members - Mjengo Hub",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeVBoWnljRk95Z3Z3RXd4Vi1kZjZHUUhuamVPM3ZHWDZDeV9xbHh1MWdaSWdGb0JvQXZ2eUVHSDZQeTg5TXRFd00xeEtZenFsTUI1empaQnVGSGM1Y1VPMlZ2dDRBQlNkcVYwSmFSbjVRY2daUHBsd2VvMVhCS0xXaE1QYmlJWU1XVERQYUxoc0p3UzBVNzJfNDZBNmtJNEpiWXRET3QwdVB4VHZmSVVBNWstX0o2a3NPWmthUVdxdnQ0NVhzSWVSSl9RMA?oc=5",
+      "publisher": "Mjengo Hub",
+      "published": "Sun, 27 Dec 2026 13:06:08 GMT",
+      "query": "Japan (logistics OR hotel OR data center OR infrastructure) fund acquisition when:14d",
+      "first_seen": "2026-12-28",
+      "status": "unverified"
+    },
+    {
+      "id": "4127f7b9cd11819b6f675a26",
+      "title": "ニチレイ株が上場来高値 香港の投資ファンド、オアシスがTOB検討 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VTmxMZlBJVmNIb0NNcFF0bTU0SnJuQl9XT0R6TnBfOWFWRHNjYXdKcC1TckJtSnZQdS1PNDhyRFdBS2NGUVJuZERRbkxwMHlnMGU0bmdMVUl2SmZQZ0RkNm41blNnLUVsRjBLQQ?oc=5",
+      "publisher": "日本経済新聞",
+      "published": "Mon, 28 Dec 2026 01:23:30 GMT",
+      "query": "日本 (投資ファンド OR 外資) (TOB OR 非公開化 OR 事業買収) when:14d",
+      "first_seen": "2026-12-28",
+      "status": "unverified"
+    },
+    {
+      "id": "a2cdf1a2db1ae6758ebe0200",
+      "title": "投資ファンドが主要株主に 小林製薬、創業家側が譲渡 - 山形新聞",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUGE3S29OeDRjVGU1X3BXZkVDZjU3V2hjZWpvSnpvMXFKVndVYm5oMWN0MHdjRVFRa3hZMkJMYm9mcVlhQnZYM0pBLWdlRHVnUHJjNkdZUV9lYmhVYWNEbUFyNXZEaEpVcE0xU001R1dQTFh6YTJZeENQRFA3dXpqWXI3Tllyc3lxc0FvaA?oc=5",
+      "publisher": "山形新聞",
+      "published": "Thu, 24 Dec 2026 09:41:00 GMT",
+      "query": "日本 (投資ファンド OR 外資) (TOB OR 非公開化 OR 事業買収) when:14d",
+      "first_seen": "2026-12-28",
+      "status": "unverified"
+    },
+    {
+      "id": "0d2a4af877a577bff2de0a45",
+      "title": "投資ファンドが主要株主に 小林製薬、創業家側が譲渡 - 西日本新聞me",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GWFBYNFdNS0ROMkRmUXh2WWNJaGtwcU16a3ctNTVKNkg0SlhIR0NEMEhaektNUVhRRmNzOEt4OVRHY2dQM3hYU25WOVpHVTgyNHhXNDFn?oc=5",
+      "publisher": "西日本新聞me",
+      "published": "Thu, 24 Dec 2026 09:41:10 GMT",
+      "query": "日本 (投資ファンド OR 外資) (TOB OR 非公開化 OR 事業買収) when:14d",
+      "first_seen": "2026-12-28",
+      "status": "unverified"
     }
   ]
 }
